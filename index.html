@@ -513,10 +513,10 @@ body.is-boss .act-panel{display:block}
 }
 </style>
 </head>
-<body class="is-boss">
+<body>
 
 <!-- 登录页 -->
-<div class="login-screen hidden" id="loginScreen">
+<div class="login-screen" id="loginScreen">
   <div class="login-card">
     <div class="login-brand">
       <span class="lb-badge">🎸</span>
@@ -1987,6 +1987,8 @@ if(initSession){
   applyRole();
 } else {
   document.body.classList.add('locked');
+  document.body.classList.remove('is-boss');
+  loginScreen.classList.remove('hidden');
   $('#footerLogout').style.display = 'none';
 }
 </script>
