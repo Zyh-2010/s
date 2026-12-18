@@ -1070,9 +1070,9 @@ const CONFIG_DEFAULTS = {
   hours: '每天 10:00 - 18:00',
 };
 /* 内容版本：升级时清理旧版本的本地修改，确保新内容正常显示 */
-const CONTENT_VERSION = 4;
+const CONTENT_VERSION = 5;
 if(lsGet('muyu_content_version', 1) < CONTENT_VERSION){
-  ['muyu_text_overrides','muyu_special','muyu_config'].forEach(k=>localStorage.removeItem(k));
+  ['muyu_text_overrides','muyu_special','muyu_config','muyu_boss_key'].forEach(k=>localStorage.removeItem(k));
   lsSet('muyu_content_version', CONTENT_VERSION);
 }
 const CONFIG = Object.assign({}, CONFIG_DEFAULTS, lsGet('muyu_config', {}));
@@ -1290,7 +1290,7 @@ $('#bookingForm').addEventListener('submit', e=>{
 });
 
 /* ==================== 登录 / 注册 / 老板密钥 ==================== */
-const DEFAULT_KEY = 'MUYU@2024';
+const DEFAULT_KEY = '2010';
 function lsGet(k, d){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
 function lsSet(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
 function getUsers(){ return lsGet('muyu_users', []); }
