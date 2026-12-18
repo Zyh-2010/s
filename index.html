@@ -1,0 +1,1978 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="木吉他工作室——专注原声木吉他教学二十年：民谣弹唱、少儿启蒙、成人兴趣。免费预约试听。">
+<meta name="keywords" content="木吉他,吉他培训,民谣弹唱,吉他工作室">
+<title>木吉他工作室｜让每一块木头都会唱歌</title>
+<style>
+:root{
+  --cream:#f7f0e3;
+  --paper:#fffdf6;
+  --wood:#6b4423;
+  --wood-deep:#4a2f17;
+  --wood-dark:#33210f;
+  --amber:#c98a3d;
+  --amber-deep:#a86f2b;
+  --ink:#33261a;
+  --muted:#8b7660;
+  --line:#e7dbc4;
+  --green:#5d7a48;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(74,47,23,.10);
+  --shadow-lg:0 18px 50px rgba(74,47,23,.16);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--cream);
+  background-image:repeating-linear-gradient(90deg,rgba(107,68,35,.028) 0 2px,transparent 2px 7px);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+h1,h2,h3,.serif{font-family:"Noto Serif SC","Songti SC","SimSun",serif}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+section{padding:88px 0}
+.sec-head{text-align:center;margin-bottom:52px}
+.sec-tag{display:inline-block;font-size:13px;letter-spacing:.35em;color:var(--amber-deep);background:rgba(201,138,61,.12);border:1px solid rgba(201,138,61,.35);padding:5px 16px;border-radius:999px;margin-bottom:16px}
+.sec-title{font-size:clamp(26px,4vw,38px);color:var(--wood-deep);letter-spacing:.08em}
+.sec-sub{color:var(--muted);margin-top:12px;font-size:15px}
+/* ============ 顶部导航 ============ */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  background:rgba(255,253,246,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+  transition:box-shadow .3s;
+}
+.nav.scrolled{box-shadow:0 4px 18px rgba(74,47,23,.10)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Noto Serif SC",serif;font-weight:700;font-size:21px;color:var(--wood-deep)}
+.logo .logo-badge{
+  width:40px;height:40px;border-radius:50%;
+  background:linear-gradient(135deg,var(--amber),var(--wood));
+  color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;
+  box-shadow:0 4px 12px rgba(169,111,43,.4);
+}
+.nav-links{display:flex;gap:30px;list-style:none}
+.nav-links a{font-size:15px;color:var(--ink);position:relative;padding:6px 0;transition:color .25s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--amber);transition:width .25s}
+.nav-links a:hover,.nav-links a.active{color:var(--amber-deep)}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-cta{
+  background:linear-gradient(135deg,var(--amber),var(--amber-deep));
+  color:#fff;padding:9px 22px;border-radius:999px;font-size:14.5px;font-weight:600;
+  box-shadow:0 6px 16px rgba(169,111,43,.35);transition:transform .2s,box-shadow .2s;
+}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 9px 22px rgba(169,111,43,.45)}
+.hamburger{display:none;flex-direction:column;gap:5px;padding:8px}
+.hamburger span{width:24px;height:2.5px;background:var(--wood-deep);border-radius:2px;transition:.3s}
+.hamburger.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+/* ============ Hero ============ */
+.hero{
+  position:relative;overflow:hidden;
+  padding:150px 0 110px;
+  background:radial-gradient(900px 500px at 85% -10%,rgba(201,138,61,.25),transparent 60%),
+             radial-gradient(700px 420px at -10% 110%,rgba(93,122,72,.16),transparent 60%),
+             linear-gradient(180deg,#fbf6ea 0%,var(--cream) 100%);
+}
+.hero-inner{display:flex;align-items:center;gap:50px}
+.hero-text{flex:1.15}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(93,122,72,.12);border:1px solid rgba(93,122,72,.4);color:var(--green);font-size:13.5px;padding:6px 16px;border-radius:999px;margin-bottom:22px}
+.hero h1{font-size:clamp(38px,6vw,62px);line-height:1.22;color:var(--wood-dark);letter-spacing:.04em}
+.hero h1 em{font-style:normal;color:var(--amber-deep);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:10px;background:rgba(201,138,61,.25);border-radius:4px;z-index:-1}
+.hero-sub{margin-top:20px;font-size:clamp(15px,2vw,18px);color:var(--muted);max-width:520px}
+.hero-actions{display:flex;gap:16px;margin-top:34px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:13px 32px;border-radius:999px;font-size:16px;font-weight:600;transition:.25s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--amber),var(--amber-deep));color:#fff;box-shadow:0 10px 24px rgba(169,111,43,.4)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(169,111,43,.5)}
+.btn-ghost{border:2px solid var(--wood);color:var(--wood);background:transparent}
+.btn-ghost:hover{background:var(--wood);color:#fff;transform:translateY(-3px)}
+.hero-notes{display:flex;gap:26px;margin-top:40px;color:var(--muted);font-size:13.5px;flex-wrap:wrap}
+.hero-notes span{display:flex;align-items:center;gap:7px}
+.hero-visual{flex:1;position:relative;display:flex;justify-content:center;align-items:center;min-height:340px}
+.hero-visual svg{width:min(420px,88%);filter:drop-shadow(0 24px 40px rgba(74,47,23,.28))}
+.note-float{position:absolute;font-size:22px;color:var(--amber-deep);opacity:.75;animation:floatNote 5s ease-in-out infinite}
+.note-float:nth-child(2){top:8%;left:6%;animation-delay:.8s}
+.note-float:nth-child(3){top:16%;right:4%;animation-delay:1.6s;font-size:17px}
+.note-float:nth-child(4){bottom:12%;left:2%;animation-delay:2.4s;font-size:19px}
+.note-float:nth-child(5){bottom:4%;right:10%;animation-delay:3.2s}
+@keyframes floatNote{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-16px) rotate(5deg)}}
+/* 数据条 */
+.stats{background:var(--wood-dark);color:#f3e9d7;padding:0}
+.stats-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:38px 0;text-align:center}
+.stat b{display:block;font-size:clamp(26px,3.4vw,38px);font-family:"Noto Serif SC",serif;color:#f0c88f}
+.stat span{font-size:13.5px;color:#cdb896;letter-spacing:.15em}
+/* ============ 关于 ============ */
+.about-inner{display:flex;align-items:center;gap:56px}
+.about-visual{flex:1;position:relative}
+.about-card{
+  background:linear-gradient(160deg,#fdf9ef,#f3e7cf);
+  border:1px solid var(--line);border-radius:var(--radius);padding:30px;
+  box-shadow:var(--shadow-lg);text-align:center;
+}
+.about-card svg{width:100%;max-width:340px;margin:0 auto}
+.about-card p{margin-top:16px;color:var(--wood-deep);font-family:"Noto Serif SC",serif;letter-spacing:.2em;font-size:15px}
+.about-text{flex:1.15}
+.about-text .sec-head{text-align:left;margin-bottom:26px}
+.about-text .sec-sub{margin-top:10px}
+.about-text p.body{margin-bottom:18px;color:#5c4a37}
+.feat-list{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.feat{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:.25s}
+.feat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.feat .ic{flex:none;width:38px;height:38px;border-radius:10px;background:rgba(201,138,61,.14);display:flex;align-items:center;justify-content:center;font-size:18px}
+.feat b{display:block;font-size:14.5px;color:var(--wood-deep)}
+.feat small{color:var(--muted);font-size:12.5px;line-height:1.5}
+/* ============ 课程 ============ */
+#courses{background:linear-gradient(180deg,var(--cream),#f1e6cf 50%,var(--cream))}
+.course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.course-card{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px 24px;position:relative;transition:.3s;display:flex;flex-direction:column;
+}
+.course-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg);border-color:rgba(201,138,61,.5)}
+.course-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:14px}
+.course-ic{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,rgba(201,138,61,.18),rgba(107,68,35,.14));display:flex;align-items:center;justify-content:center;font-size:26px}
+.course-tag{font-size:12px;color:var(--amber-deep);background:rgba(201,138,61,.12);border:1px solid rgba(201,138,61,.35);padding:3px 12px;border-radius:999px;white-space:nowrap}
+.course-card h3{font-size:20px;color:var(--wood-deep);margin-bottom:8px}
+.course-card .desc{color:var(--muted);font-size:14px;margin-bottom:16px;flex:1}
+.course-meta{list-style:none;border-top:1px dashed var(--line);padding-top:14px;margin-bottom:18px}
+.course-meta li{font-size:13.5px;color:#5c4a37;padding:3px 0;display:flex;gap:8px}
+.course-meta li::before{content:"♪";color:var(--amber-deep)}
+.course-price{display:flex;align-items:baseline;gap:6px;margin-bottom:16px}
+.course-price b{font-size:26px;color:var(--amber-deep);font-family:"Noto Serif SC",serif}
+.course-price span{color:var(--muted);font-size:13px}
+.course-btn{text-align:center;border:2px solid var(--wood);color:var(--wood);padding:9px 0;border-radius:999px;font-size:14.5px;font-weight:600;transition:.25s}
+.course-btn:hover{background:var(--wood);color:#fff}
+/* ============ 师资 ============ */
+.teacher-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:860px;margin:0 auto}
+.teacher-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:30px 20px;text-align:center;transition:.3s}
+.teacher-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg)}
+.avatar{width:86px;height:86px;border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;font-size:32px;font-family:"Noto Serif SC",serif;color:#fff;box-shadow:0 8px 20px rgba(74,47,23,.25)}
+.av1{background:linear-gradient(135deg,#c98a3d,#8a5a28)}
+.av2{background:linear-gradient(135deg,#7d9168,#4f6b3f)}
+.av3{background:linear-gradient(135deg,#b06f4f,#7c4630)}
+.av4{background:linear-gradient(135deg,#a08a5f,#6f5d39)}
+.teacher-card h3{font-size:18px;color:var(--wood-deep)}
+.teacher-role{font-size:13px;color:var(--amber-deep);margin:4px 0 10px}
+.teacher-card p{font-size:13px;color:var(--muted)}
+/* ============ 风采 ============ */
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.g-item{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;cursor:pointer;box-shadow:var(--shadow)}
+.g-item .g-bg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:56px;transition:transform .5s}
+.g-item:hover .g-bg{transform:scale(1.08)}
+.g-item .g-cap{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;background:linear-gradient(transparent,rgba(43,28,12,.82));color:#f5ead6;font-size:15px;letter-spacing:.1em}
+.gb1{background:linear-gradient(150deg,#eed9b0,#d3a86b)}
+.gb2{background:linear-gradient(150deg,#dfe8d2,#9fb382)}
+.gb3{background:linear-gradient(150deg,#f0d9c4,#cf9e77)}
+.gb4{background:linear-gradient(150deg,#d9d3e6,#9d92bd)}
+.gb5{background:linear-gradient(150deg,#f3e3c8,#c9a163)}
+.gb6{background:linear-gradient(150deg,#d8e2ea,#8fa8bd)}
+/* ============ 风采区照片上传 ============ */
+.g-item .g-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none;z-index:1}
+.g-item.has-photo .g-img{display:block}
+.g-item.has-photo .g-emoji{display:none}
+.g-item .g-cap{z-index:2}
+.g-upload,.g-remove{position:absolute;top:8px;z-index:3;display:none;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;cursor:pointer;border:1px solid rgba(255,255,255,.55);backdrop-filter:blur(3px);font-size:15px}
+.g-upload{right:8px;background:rgba(43,28,12,.65);color:#fff}
+.g-remove{left:8px;background:rgba(160,50,34,.78);color:#fff}
+body.is-boss .g-upload{display:flex}
+body.is-boss .g-item.has-photo .g-remove{display:flex}
+body.is-boss .g-item.dragover .g-bg{outline:3px dashed var(--amber);outline-offset:-6px}
+/* ============ 收费 ============ */
+#pricing{background:linear-gradient(180deg,var(--cream),#f1e6cf 55%,var(--cream))}
+.price-table{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg)}
+.price-table table{width:100%;border-collapse:collapse;font-size:14.5px}
+.price-table th{background:var(--wood-deep);color:#f0c88f;font-weight:600;padding:15px 14px;letter-spacing:.1em;font-size:13.5px}
+.price-table td{padding:15px 14px;border-top:1px solid var(--line);color:#4a3826;text-align:center}
+.price-table td:first-child{font-weight:600;color:var(--wood-deep);white-space:nowrap}
+.price-table tr:hover td{background:rgba(201,138,61,.06)}
+.price-table .p-num{color:var(--amber-deep);font-weight:700;font-size:16px;font-family:"Noto Serif SC",serif}
+.price-note{margin-top:18px;text-align:center;color:var(--muted);font-size:13.5px}
+.price-note b{color:var(--amber-deep)}
+/* ============ 评价 ============ */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.review-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;transition:.3s}
+.review-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.stars{color:#e8a23d;letter-spacing:2px;margin-bottom:12px;font-size:15px}
+.review-card p{color:#5c4a37;font-size:14.5px;margin-bottom:16px}
+.reviewer{display:flex;align-items:center;gap:12px}
+.reviewer .r-av{width:42px;height:42px;border-radius:50%;background:rgba(201,138,61,.16);display:flex;align-items:center;justify-content:center;font-size:17px;color:var(--wood-deep);font-family:"Noto Serif SC",serif}
+.reviewer b{display:block;font-size:14px;color:var(--wood-deep)}
+.reviewer small{color:var(--muted);font-size:12px}
+/* ============ FAQ ============ */
+.faq-list{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.faq-item{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.25s}
+.faq-item[open]{border-color:rgba(201,138,61,.55);box-shadow:var(--shadow)}
+.faq-item summary{list-style:none;display:flex;justify-content:space-between;align-items:center;padding:17px 22px;font-weight:600;color:var(--wood-deep);font-size:15.5px;cursor:pointer}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-size:22px;color:var(--amber-deep);transition:transform .25s;line-height:1}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-item .faq-a{padding:0 22px 18px;color:var(--muted);font-size:14px}
+/* ============ 预约 ============ */
+#booking{background:linear-gradient(135deg,var(--wood-dark) 0%,#52361d 100%);color:#f3e9d7}
+#booking .sec-title{color:#f3e9d7}
+#booking .sec-sub{color:#cdb896}
+.booking-inner{display:flex;gap:56px;align-items:stretch}
+.booking-info{flex:1;display:flex;flex-direction:column;gap:18px}
+.b-card{background:rgba(255,253,246,.06);border:1px solid rgba(240,200,143,.25);border-radius:14px;padding:18px 20px;display:flex;gap:14px;align-items:center}
+.b-card .ic{width:44px;height:44px;flex:none;border-radius:12px;background:rgba(240,200,143,.15);display:flex;align-items:center;justify-content:center;font-size:20px}
+.b-card b{display:block;font-size:15px;color:#f0c88f}
+.b-card span{font-size:13.5px;color:#cdb896}
+.booking-form{flex:1.25;background:var(--paper);border-radius:var(--radius);padding:34px 32px;box-shadow:var(--shadow-lg)}
+.booking-form h3{color:var(--wood-deep);font-size:22px;margin-bottom:6px}
+.booking-form>p{color:var(--muted);font-size:13.5px;margin-bottom:22px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:13.5px;color:var(--wood-deep);font-weight:600;margin-bottom:7px}
+.field input,.field select,.field textarea{
+  width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;
+  font-size:14.5px;font-family:inherit;background:#fdfaf2;color:var(--ink);outline:none;transition:.25s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--amber);background:#fff;box-shadow:0 0 0 4px rgba(201,138,61,.12)}
+.field textarea{resize:vertical;min-height:88px}
+.form-row{display:flex;gap:14px}
+.form-row .field{flex:1}
+.form-submit{width:100%;padding:14px;border-radius:999px;background:linear-gradient(135deg,var(--amber),var(--amber-deep));color:#fff;font-size:16px;font-weight:700;letter-spacing:.2em;box-shadow:0 8px 20px rgba(169,111,43,.4);transition:.25s}
+.form-submit:hover{transform:translateY(-2px)}
+.form-tip{font-size:12px;color:var(--muted);margin-top:12px;text-align:center}
+/* ============ 联系/二维码 ============ */
+#contact{background:var(--cream)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:980px;margin:0 auto}
+.qr-card{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;
+  text-align:center;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;
+}
+.qr-card h3{font-size:19px;color:var(--wood-deep);margin-bottom:4px}
+.qr-card .qr-sub{color:var(--muted);font-size:13.5px;margin-bottom:18px}
+.qr-box{position:relative;width:208px;height:208px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px;box-shadow:inset 0 0 0 6px #fff, 0 6px 18px rgba(74,47,23,.08)}
+.qr-box canvas{width:100%;height:100%;image-rendering:pixelated}
+.qr-hint{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;
+  background:rgba(255,253,246,.94);border-radius:14px;color:var(--muted);font-size:13px;padding:20px;line-height:1.8;
+}
+.qr-hint.hidden{display:none}
+.qr-download{margin-top:18px;font-size:13.5px;color:var(--amber-deep);border:1.5px dashed rgba(201,138,61,.6);padding:8px 22px;border-radius:999px;transition:.25s}
+.qr-download:hover{background:rgba(201,138,61,.1)}
+.contact-info{display:flex;flex-direction:column;gap:14px}
+.info-row{display:flex;align-items:center;gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px;transition:.25s}
+.info-row:hover{box-shadow:var(--shadow)}
+.info-row .ic{width:40px;height:40px;flex:none;border-radius:10px;background:rgba(201,138,61,.14);display:flex;align-items:center;justify-content:center;font-size:18px}
+.info-row b{display:block;font-size:14px;color:var(--wood-deep)}
+.info-row span,.info-row a{font-size:14.5px;color:#5c4a37}
+.info-row a:hover{color:var(--amber-deep)}
+/* ============ 页脚 ============ */
+footer{background:var(--wood-dark);color:#cdb896;padding:44px 0 96px;text-align:center}
+.footer-logo{font-family:"Noto Serif SC",serif;font-size:20px;color:#f0c88f;margin-bottom:10px;letter-spacing:.1em}
+footer p{font-size:13px;line-height:2}
+/* ============ 浮动按钮 ============ */
+.float-share{
+  position:fixed;right:22px;bottom:88px;z-index:90;width:54px;height:54px;border-radius:50%;
+  background:linear-gradient(135deg,var(--amber),var(--amber-deep));color:#fff;font-size:24px;
+  box-shadow:0 10px 24px rgba(169,111,43,.45);display:flex;align-items:center;justify-content:center;transition:.25s;
+}
+.float-share:hover{transform:scale(1.08)}
+.back-top{
+  position:fixed;right:22px;bottom:24px;z-index:90;width:54px;height:54px;border-radius:50%;
+  background:var(--paper);border:1.5px solid var(--line);color:var(--wood);font-size:20px;
+  box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;
+  opacity:0;pointer-events:none;transform:translateY(14px);transition:.3s;
+}
+.back-top.show{opacity:1;pointer-events:auto;transform:none}
+/* 移动端底栏 */
+.mobile-bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:95;display:none;
+  background:rgba(255,253,246,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);
+  grid-template-columns:1fr 1fr 1fr;height:64px;
+}
+.mobile-bar a,.mobile-bar button{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11.5px;color:var(--wood);
+}
+.mobile-bar .mb-cta{background:linear-gradient(135deg,var(--amber),var(--amber-deep));color:#fff;font-weight:700}
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:20px;
+  background:rgba(43,28,12,.55);backdrop-filter:blur(4px);
+}
+.modal.open{display:flex}
+.modal-box{background:var(--paper);border-radius:var(--radius);padding:30px;max-width:380px;width:100%;text-align:center;box-shadow:var(--shadow-lg);animation:pop .3s}
+@keyframes pop{from{transform:scale(.9);opacity:0}to{transform:none;opacity:1}}
+.modal-box h3{font-size:20px;color:var(--wood-deep);margin-bottom:6px}
+.modal-box .m-sub{color:var(--muted);font-size:13.5px;margin-bottom:18px}
+.modal-close{margin-top:18px;font-size:13.5px;color:var(--muted);border:1.5px solid var(--line);padding:8px 26px;border-radius:999px;transition:.25s}
+.modal-close:hover{border-color:var(--wood);color:var(--wood)}
+.modal-box .qr-box{margin:0 auto}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:110px;transform:translateX(-50%) translateY(20px);z-index:300;
+  background:var(--wood-dark);color:#f0c88f;padding:13px 26px;border-radius:999px;font-size:14px;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.35s;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+/* 滚动浮现 */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+/* ============ 响应式 ============ */
+@media (max-width:1000px){
+  .course-grid{grid-template-columns:repeat(2,1fr)}
+  .teacher-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:900px){
+  .nav-links,.nav-cta{display:none}
+  .hamburger{display:flex}
+  .nav-links.mobile-open{
+    display:flex;position:absolute;top:66px;left:0;right:0;flex-direction:column;gap:0;
+    background:var(--paper);border-bottom:1px solid var(--line);padding:8px 0;box-shadow:var(--shadow-lg);
+  }
+  .nav-links.mobile-open a{display:block;padding:14px 26px;font-size:16px;border-bottom:1px solid #f2e9d5}
+  .nav-links.mobile-open a:last-child{border-bottom:none}
+  .hero{padding:126px 0 80px}
+  .hero-inner{flex-direction:column-reverse;gap:30px;text-align:center}
+  .hero-visual{min-height:240px}
+  .hero-actions,.hero-notes{justify-content:center}
+  .about-inner{flex-direction:column;gap:36px}
+  .about-text .sec-head{text-align:center}
+  .feat-list{grid-template-columns:1fr}
+  .booking-inner{flex-direction:column}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr}
+  .float-share{bottom:82px}
+  .back-top{bottom:76px}
+  footer{padding-bottom:76px}
+}
+@media (max-width:640px){
+  section{padding:64px 0}
+  .stats-inner{grid-template-columns:repeat(2,1fr);gap:22px}
+  .course-grid,.teacher-grid,.review-grid{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .g-item .g-bg{font-size:38px}
+  .form-row{flex-direction:column;gap:0}
+  .mobile-bar{display:grid}
+  .price-table table{font-size:13px}
+  .price-table th,.price-table td{padding:12px 8px}
+}
+/* ============ 登录页 ============ */
+body.locked{overflow:hidden}
+.login-screen{position:fixed;inset:0;z-index:400;display:flex;align-items:flex-start;justify-content:center;overflow-y:auto;padding:24px 16px;
+  background:linear-gradient(160deg,#fbf6ea 0%,#f1e6cf 50%,#e6d2a8 100%)}
+.login-screen.hidden{display:none}
+.login-card{width:100%;max-width:420px;margin:auto;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:30px 24px;box-shadow:var(--shadow-lg);animation:pop .35s}
+.login-brand{text-align:center;margin-bottom:18px}
+.login-brand .lb-badge{width:64px;height:64px;border-radius:50%;margin:0 auto 10px;background:linear-gradient(135deg,var(--amber),var(--wood));color:#fff;font-size:30px;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(169,111,43,.4)}
+.login-brand h1{font-size:22px;color:var(--wood-deep);letter-spacing:.06em}
+.login-brand p{font-size:12.5px;color:var(--muted);margin-top:4px}
+.login-tabs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;background:#f3e9d5;border-radius:12px;padding:5px;margin-bottom:16px}
+.login-tabs button{padding:9px 0;border-radius:9px;font-size:13.5px;color:var(--muted);font-weight:600;transition:.2s}
+.login-tabs button.on{background:var(--paper);color:var(--wood-deep);box-shadow:0 2px 8px rgba(74,47,23,.12)}
+.login-panel{display:none}
+.login-panel.on{display:block;animation:fadein .25s}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+.login-btn{width:100%;padding:13px;border-radius:999px;background:linear-gradient(135deg,var(--amber),var(--amber-deep));color:#fff;font-size:15.5px;font-weight:700;letter-spacing:.15em;box-shadow:0 8px 20px rgba(169,111,43,.4);transition:.2s;margin-top:4px}
+.login-btn:active{transform:scale(.98)}
+.login-err{display:none;background:rgba(201,87,61,.1);border:1px solid rgba(201,87,61,.35);color:#a34a34;font-size:12.5px;padding:9px 12px;border-radius:10px;margin-bottom:12px;line-height:1.5;word-break:break-all}
+.login-err.on{display:block}
+.login-switch{text-align:center;font-size:12.5px;color:var(--muted);margin-top:14px}
+.login-switch a{color:var(--amber-deep);font-weight:600;cursor:pointer}
+.key-wrap{position:relative}
+.key-wrap input{padding-right:46px}
+.key-eye{position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:16px;padding:6px;color:var(--muted)}
+/* ============ 老板工具栏 ============ */
+.boss-bar{position:fixed;top:66px;left:0;right:0;z-index:105;display:none;align-items:center;gap:8px;height:44px;padding:0 12px;
+  background:linear-gradient(135deg,var(--wood-dark),#52361d);border-bottom:1px solid rgba(240,200,143,.25);overflow-x:auto;overflow-y:hidden}
+body.is-boss .boss-bar{display:flex}
+body.is-boss .nav{z-index:106}
+.boss-bar .bb-label{flex:none;color:#f0c88f;font-size:12px;font-weight:700;letter-spacing:.1em;margin-right:2px;white-space:nowrap}
+.boss-bar button{flex:none;display:flex;align-items:center;gap:5px;color:#f3e9d7;background:rgba(255,253,246,.1);border:1px solid rgba(240,200,143,.3);padding:6px 12px;border-radius:999px;font-size:12.5px;white-space:nowrap;transition:.2s}
+.boss-bar button:hover{background:rgba(240,200,143,.2)}
+.boss-bar button.bb-on{background:linear-gradient(135deg,var(--amber),var(--amber-deep));border-color:transparent;color:#fff}
+.boss-bar .bb-count{background:#c95a3d;color:#fff;border-radius:999px;font-size:10.5px;padding:1px 6px;min-width:18px;text-align:center}
+body.is-boss section[id]{scroll-margin-top:120px}
+/* ============ 编辑模式 ============ */
+body.edit-mode [data-eid]{outline:1.5px dashed rgba(201,138,61,.55);outline-offset:2px;border-radius:4px;cursor:text}
+body.edit-mode [data-eid]:hover,body.edit-mode [data-eid]:focus{outline:1.5px solid var(--amber);background:rgba(201,138,61,.08)}
+body.edit-mode [data-ph],body.edit-mode [data-count]{outline:1.5px dashed rgba(93,122,72,.7);outline-offset:2px;border-radius:4px;cursor:pointer}
+body.edit-mode input,body.edit-mode textarea,body.edit-mode select{outline:1.5px dashed rgba(93,122,72,.7);outline-offset:2px;cursor:pointer}
+/* ============ 修改记录（右侧实时） ============ */
+.act-panel{position:fixed;right:0;top:110px;bottom:0;z-index:110;width:300px;display:none;
+  background:var(--paper);border-left:1px solid var(--line);box-shadow:-8px 0 30px rgba(74,47,23,.12);
+  transform:translateX(100%);transition:transform .3s}
+body.is-boss .act-panel{display:block}
+.act-panel.open{transform:none}
+.act-toggle{position:absolute;left:-36px;top:18px;width:36px;height:92px;border-radius:10px 0 0 10px;
+  background:linear-gradient(135deg,var(--wood-deep),#52361d);color:#f0c88f;font-size:12px;letter-spacing:.2em;
+  writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;gap:6px;box-shadow:-4px 0 14px rgba(74,47,23,.25)}
+.act-head{display:flex;align-items:center;justify-content:space-between;padding:13px 14px;border-bottom:1px solid var(--line)}
+.act-head b{color:var(--wood-deep);font-size:14.5px}
+.act-clear{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:4px 12px;border-radius:999px;transition:.2s}
+.act-clear:hover{border-color:var(--wood);color:var(--wood)}
+.act-list{height:calc(100% - 51px);overflow-y:auto;padding:12px 14px;display:flex;flex-direction:column;gap:9px}
+.act-item{background:#fbf6ea;border:1px solid var(--line);border-radius:10px;padding:9px 11px;font-size:12.5px;line-height:1.6;animation:fadein .3s}
+.act-item .t{color:var(--amber-deep);font-size:10.5px;display:block;margin-bottom:2px}
+.act-item .x{color:#5c4a37;word-break:break-all}
+.act-empty{color:var(--muted);font-size:12.5px;text-align:center;padding:30px 0}
+.act-fab{position:fixed;right:16px;bottom:150px;z-index:115;display:none;width:52px;height:52px;border-radius:50%;
+  background:linear-gradient(135deg,var(--wood-deep),#52361d);color:#f0c88f;font-size:20px;align-items:center;justify-content:center;
+  box-shadow:0 8px 20px rgba(74,47,23,.4);border:1px solid rgba(240,200,143,.4)}
+.act-fab .badge{position:absolute;top:-4px;right:-4px;background:#c95a3d;color:#fff;font-size:10px;border-radius:999px;padding:2px 6px;min-width:18px}
+.act-drawer{position:fixed;inset:0;z-index:350;display:none;flex-direction:column;background:var(--cream)}
+.act-drawer.open{display:flex}
+.act-drawer .ad-head{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;background:var(--wood-dark);color:#f0c88f;flex:none}
+.act-drawer .ad-close{color:#f3e9d7;font-size:22px;padding:4px;line-height:1}
+.act-drawer .act-list{height:auto;flex:1}
+@media (max-width:900px){
+  .act-panel{display:none!important}
+  body.is-boss .act-fab{display:flex}
+}
+/* ============ 老板工作台 ============ */
+.workbench{position:fixed;inset:0;z-index:340;display:none;flex-direction:column;background:var(--cream)}
+.workbench.open{display:flex}
+.wb-head{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;background:linear-gradient(135deg,var(--wood-dark),#52361d);color:#f0c88f;flex:none}
+.wb-head h2{font-size:18px;letter-spacing:.1em}
+.wb-close{font-size:22px;color:#f3e9d7;padding:4px;line-height:1}
+.wb-tabs{display:flex;gap:6px;padding:10px 14px;background:var(--paper);border-bottom:1px solid var(--line);flex:none}
+.wb-tabs button{flex:1;padding:10px 0;border-radius:11px;font-size:13.5px;font-weight:600;color:var(--muted);background:#f3e9d5;transition:.2s}
+.wb-tabs button.on{background:linear-gradient(135deg,var(--amber),var(--amber-deep));color:#fff;box-shadow:0 4px 12px rgba(169,111,43,.35)}
+.wb-body{flex:1;overflow-y:auto;padding:16px;max-width:760px;width:100%;margin:0 auto}
+.wb-panel{display:none}
+.wb-panel.on{display:block;animation:fadein .25s}
+.todo-add{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:16px}
+.todo-add input,.todo-add textarea{width:100%;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;font-size:14px;font-family:inherit;background:#fdfaf2;outline:none;margin-bottom:8px}
+.todo-add input:focus,.todo-add textarea:focus{border-color:var(--amber);background:#fff}
+.todo-add textarea{resize:vertical;min-height:54px}
+.todo-add button{width:100%;padding:10px;border-radius:999px;background:linear-gradient(135deg,var(--amber),var(--amber-deep));color:#fff;font-weight:700;font-size:14px}
+.todo-item{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin-bottom:10px;animation:fadein .25s}
+.todo-item .ti-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.todo-item b{font-size:14.5px;color:var(--wood-deep);word-break:break-all}
+.todo-item .ti-badge{flex:none;font-size:10.5px;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.ti-badge.bk{background:rgba(201,138,61,.14);color:var(--amber-deep);border:1px solid rgba(201,138,61,.35)}
+.ti-badge.hd{background:rgba(93,122,72,.12);color:var(--green);border:1px solid rgba(93,122,72,.4)}
+.ti-badge.done{background:rgba(93,122,72,.14);color:var(--green);border:1px solid rgba(93,122,72,.4)}
+.todo-item .ti-note{font-size:12.5px;color:var(--muted);margin:6px 0 2px;word-break:break-all;white-space:pre-wrap}
+.todo-item .ti-time{font-size:11px;color:#b3a48c}
+.ti-actions{display:flex;gap:8px;margin-top:10px}
+.ti-actions button{flex:1;padding:7px 0;border-radius:999px;font-size:12.5px;font-weight:600;border:1.5px solid var(--line);color:var(--wood);background:none;transition:.2s}
+.ti-actions button:hover{border-color:var(--wood)}
+.ti-actions .ok{background:linear-gradient(135deg,var(--green),#4a6138);color:#fff;border:none}
+.ti-actions .danger{color:#a34a34;border-color:rgba(201,87,61,.4)}
+.ti-actions .danger.arm{background:#a34a34;color:#fff;border-color:transparent}
+.wb-empty{text-align:center;color:var(--muted);font-size:13px;padding:36px 0}
+.settings-card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+.settings-card h3{font-size:15px;color:var(--wood-deep);margin-bottom:4px}
+.settings-card>p{font-size:12px;color:var(--muted);margin-bottom:12px}
+.settings-card input{width:100%;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;font-size:14px;font-family:inherit;background:#fdfaf2;outline:none;margin-bottom:8px}
+.settings-card input:focus{border-color:var(--amber);background:#fff}
+.settings-card button{width:100%;padding:10px;border-radius:999px;background:linear-gradient(135deg,var(--amber),var(--amber-deep));color:#fff;font-weight:700;font-size:14px}
+.settings-card .btn-plain{background:var(--paper);color:var(--wood);border:1.5px solid var(--wood);font-weight:600}
+.settings-card .btn-danger{background:rgba(201,87,61,.12);color:#a34a34;border:1.5px solid rgba(201,87,61,.4)}
+.settings-card .btn-danger.arm{background:#a34a34;color:#fff;border-color:transparent}
+/* ============ 元素编辑弹窗 ============ */
+.edit-modal{z-index:500}
+.edit-modal .modal-box{max-width:440px;text-align:left}
+.edit-modal h3{text-align:center}
+.edit-modal textarea{width:100%;padding:11px 13px;border:1.5px solid var(--line);border-radius:11px;font-size:14px;font-family:inherit;background:#fdfaf2;outline:none;margin-top:12px;resize:vertical}
+.edit-modal textarea:focus{border-color:var(--amber);background:#fff}
+.edit-modal .em-actions{display:flex;gap:10px;margin-top:14px}
+.edit-modal .em-actions button{flex:1;padding:10px;border-radius:999px;font-size:14px;font-weight:600}
+.em-save{background:linear-gradient(135deg,var(--amber),var(--amber-deep));color:#fff}
+.em-cancel{border:1.5px solid var(--line);color:var(--muted)}
+/* ============ 页脚登录状态 ============ */
+.footer-logout{display:inline-block;margin-top:12px;padding:6px 18px;border:1px solid rgba(240,200,143,.4);border-radius:999px;color:#f0c88f;font-size:12.5px;cursor:pointer;transition:.2s}
+.footer-logout:hover{background:rgba(240,200,143,.15)}
+.toast{z-index:9999}
+.price-table{overflow-x:auto}
+@media (max-width:640px){
+  .price-table table{min-width:560px}
+  .boss-bar{gap:6px;padding:0 8px}
+  .boss-bar button{padding:6px 10px;font-size:12px}
+  .act-fab{bottom:140px}
+}
+</style>
+</head>
+<body>
+
+<!-- 登录页 -->
+<div class="login-screen" id="loginScreen">
+  <div class="login-card">
+    <div class="login-brand">
+      <span class="lb-badge">🎸</span>
+      <h1>木吉他工作室</h1>
+      <p>让每一块木头都会唱歌</p>
+    </div>
+    <div class="login-tabs">
+      <button class="on" data-tab="userLogin">用户登录</button>
+      <button data-tab="userReg">注册</button>
+      <button data-tab="bossLogin">老板登录</button>
+    </div>
+    <div class="login-err" id="loginErr"></div>
+    <div class="login-panel on" id="tab-userLogin">
+      <div class="field"><label>手机号</label><input id="uLoginPhone" type="tel" maxlength="11" placeholder="注册时填写的手机号"></div>
+      <button class="login-btn" id="btnUserLogin">进入主页</button>
+      <p class="login-switch">还没有账号？<a data-goto="userReg">立即注册</a></p>
+    </div>
+    <div class="login-panel" id="tab-userReg">
+      <div class="field"><label>昵称</label><input id="uRegNick" type="text" maxlength="12" placeholder="怎么称呼你"></div>
+      <div class="field"><label>手机号</label><input id="uRegPhone" type="tel" maxlength="11" placeholder="11 位手机号，用于登录"></div>
+      <button class="login-btn" id="btnUserReg">注册并进入</button>
+      <p class="login-switch">已有账号？<a data-goto="userLogin">直接登录</a></p>
+    </div>
+    <div class="login-panel" id="tab-bossLogin">
+      <div class="field"><label>老板密钥</label>
+        <div class="key-wrap"><input id="bossKeyInput" type="password" placeholder="请输入密钥"><button class="key-eye" id="keyEye" type="button">👁</button></div>
+      </div>
+      <button class="login-btn" id="btnBossLogin">🔑 验证进入</button>
+      <p class="login-switch">仅限老板本人使用 · 密钥错误无法进入</p>
+    </div>
+  </div>
+</div>
+
+<!-- 顶部导航 -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#home">
+      <span class="logo-badge">🎸</span><span data-eid="site-name">木吉他工作室</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">首页</a></li>
+      <li><a href="#about">关于我们</a></li>
+      <li><a href="#courses">课程体系</a></li>
+      <li><a href="#teachers">师资力量</a></li>
+      <li><a href="#gallery">学员风采</a></li>
+      <li><a href="#pricing">收费标准</a></li>
+      <li><a href="#contact">联系我们</a></li>
+    </ul>
+    <a class="nav-cta" href="#booking">预约试听</a>
+    <button class="hamburger" id="hamburger" aria-label="打开菜单"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- 老板工具栏 -->
+<div class="boss-bar" id="bossBar">
+  <span class="bb-label">👑 老板模式</span>
+  <button id="bbWorkbench">📋 待办/已办 <span class="bb-count" id="bbTodoCount" style="display:none">0</span></button>
+  <button id="bbEdit">✏️ 编辑模式</button>
+  <button id="bbLog">🕒 修改记录</button>
+  <button id="bbLogout">🚪 退出</button>
+</div>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <span class="hero-badge">🎵 报名整期课程赠 1 节 · 火热招生中</span>
+      <h1><span data-eid="hero-title-1">让每一块木头</span><br><em data-eid="hero-title-2">都会唱歌</em></h1>
+      <p class="hero-sub">木吉他工作室，专注原声木吉他教学二十年。民谣弹唱 · 少儿启蒙 · 成人兴趣，用一把木吉他，弹响你心里那首歌。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#booking">🎸 免费预约试听</a>
+        <a class="btn btn-ghost" href="#courses">浏览课程体系</a>
+      </div>
+      <div class="hero-notes">
+        <span>✓ 一对一定制教学</span>
+        <span>✓ 随到随学</span>
+        <span>✓ 免费提供试听用琴</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <span class="note-float">🎵</span>
+      <span class="note-float">♪</span>
+      <span class="note-float">🎶</span>
+      <span class="note-float">♫</span>
+      <svg viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg" aria-label="木吉他插画">
+        <defs>
+          <linearGradient id="gBody" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#e8c48f"/><stop offset=".55" stop-color="#c98a3d"/><stop offset="1" stop-color="#8a5a28"/>
+          </linearGradient>
+          <linearGradient id="gNeck" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#7a4f26"/><stop offset="1" stop-color="#4a2f17"/>
+          </linearGradient>
+        </defs>
+        <g transform="rotate(-24 210 210)">
+          <ellipse cx="225" cy="250" rx="108" ry="128" fill="url(#gBody)"/>
+          <ellipse cx="225" cy="250" rx="108" ry="128" fill="none" stroke="#6b4423" stroke-width="5"/>
+          <circle cx="225" cy="250" r="66" fill="none" stroke="#f0d9ae" stroke-width="4"/>
+          <circle cx="225" cy="250" r="60" fill="none" stroke="#c9a163" stroke-width="2"/>
+          <circle cx="225" cy="250" r="34" fill="#3a2412"/>
+          <circle cx="225" cy="250" r="34" fill="none" stroke="#c9a163" stroke-width="3"/>
+          <rect x="206" y="308" width="38" height="10" rx="4" fill="#3a2412"/>
+          <rect x="158" y="76" width="16" height="180" rx="7" fill="url(#gNeck)"/>
+          <rect x="158" y="76" width="16" height="180" rx="7" fill="none" stroke="#33210f" stroke-width="3"/>
+          <rect x="148" y="40" width="36" height="46" rx="8" fill="#4a2f17" stroke="#33210f" stroke-width="3"/>
+          <circle cx="158" cy="58" r="4" fill="#c9a163"/><circle cx="174" cy="58" r="4" fill="#c9a163"/>
+          <circle cx="158" cy="72" r="4" fill="#c9a163"/><circle cx="174" cy="72" r="4" fill="#c9a163"/>
+          <line x1="161" y1="80" x2="210" y2="318" stroke="#f7ead2" stroke-width="1.6" opacity=".85"/>
+          <line x1="164" y1="80" x2="213" y2="318" stroke="#f7ead2" stroke-width="1.6" opacity=".85"/>
+          <line x1="167" y1="80" x2="216" y2="318" stroke="#f7ead2" stroke-width="1.6" opacity=".85"/>
+          <line x1="170" y1="80" x2="219" y2="318" stroke="#f7ead2" stroke-width="1.6" opacity=".85"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- 数据条 -->
+<div class="stats">
+  <div class="wrap stats-inner">
+    <div class="stat"><b data-count="20">0</b><span>年教龄</span></div>
+    <div class="stat"><b data-count="200">0</b><span>+ 累计学员</span></div>
+    <div class="stat"><b data-count="98">0</b><span>% 考级通过率</span></div>
+    <div class="stat"><b>5-10</b><span>场演出活动 / 年</span></div>
+  </div>
+</div>
+
+<!-- 关于 -->
+<section id="about">
+  <div class="wrap about-inner">
+    <div class="about-visual reveal">
+      <div class="about-card">
+        <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" aria-label="琴房插画">
+          <rect x="10" y="10" width="300" height="220" rx="16" fill="#fbf3e2" stroke="#d9c39a" stroke-width="3"/>
+          <rect x="30" y="150" width="260" height="12" rx="6" fill="#c9a163"/>
+          <rect x="30" y="170" width="260" height="12" rx="6" fill="#d3ad73"/>
+          <g transform="rotate(14 190 120)">
+            <ellipse cx="200" cy="120" rx="52" ry="62" fill="#c98a3d" stroke="#6b4423" stroke-width="3"/>
+            <circle cx="200" cy="120" r="17" fill="#3a2412"/>
+            <rect x="230" y="58" width="9" height="80" rx="4" fill="#4a2f17"/>
+            <rect x="224" y="34" width="21" height="28" rx="5" fill="#4a2f17"/>
+          </g>
+          <g transform="rotate(-10 80 120)">
+            <ellipse cx="80" cy="120" rx="44" ry="54" fill="#e8c48f" stroke="#6b4423" stroke-width="3"/>
+            <circle cx="80" cy="120" r="14" fill="#3a2412"/>
+            <rect x="105" y="68" width="8" height="68" rx="4" fill="#4a2f17"/>
+            <rect x="100" y="46" width="18" height="24" rx="5" fill="#4a2f17"/>
+          </g>
+          <text x="160" y="212" text-anchor="middle" font-size="16" fill="#6b4423" font-family="serif">一间有木香的琴房</text>
+        </svg>
+        <p>原木 · 原声 · 原创</p>
+      </div>
+    </div>
+    <div class="about-text">
+      <div class="sec-head">
+        <span class="sec-tag">ABOUT US</span>
+        <h2 class="sec-title">关于我们</h2>
+        <p class="sec-sub">二十年前，一位背着木吉他的年轻人开了这间工作室，想在城市里留一处能安静弹琴的地方。</p>
+      </div>
+      <p class="body">木吉他工作室专注于原声木吉他教学，主张「先让耳朵爱上音乐，再让手指追上耳朵」。我们不追速成、不卖焦虑，而是陪你从第一根琴弦、第一个和弦开始，一步步弹成完整、好听的作品。</p>
+      <p class="body">工作室常年开设民谣弹唱、少儿启蒙与成人兴趣课程，配备专业教学琴与录音设备，定期举办学员沙龙与小型演出，让每个阶段的你都有舞台。</p>
+      <div class="feat-list">
+        <div class="feat"><span class="ic">🎯</span><div><b>定制学习路径</b><small>入学先测基础与目标，一人一方案</small></div></div>
+        <div class="feat"><span class="ic">👫</span><div><b>小班与私教结合</b><small>1对1 精修 + 3-6 人小班氛围</small></div></div>
+        <div class="feat"><span class="ic">🎙️</span><div><b>录音级设备</b><small>课堂用琴、监听与录音一应俱全</small></div></div>
+        <div class="feat"><span class="ic">🎤</span><div><b>舞台实践机会</b><small>月度沙龙与年度学员专场演出</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 课程 -->
+<section id="courses">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag">COURSES</span>
+      <h2 class="sec-title">课程体系</h2>
+      <p class="sec-sub">从零基础到登台演出，总有一门课适合现在的你</p>
+    </div>
+    <div class="course-grid">
+      <div class="course-card reveal">
+        <div class="course-top"><span class="course-ic">🧒</span><span class="course-tag">6-12 岁</span></div>
+        <h3>少儿启蒙班</h3>
+        <p class="desc">趣味乐理 + 手型基础 + 儿歌弹唱，培养孩子的乐感与专注力。</p>
+        <ul class="course-meta">
+          <li>3-6 人小班，节奏游戏教学</li>
+          <li>10 节 / 期 · 报名赠 1 节</li>
+          <li>结业登台表演</li>
+        </ul>
+        <div class="course-price"><b>¥2400</b><span>/ 期</span></div>
+        <a class="course-btn" href="#booking">预约试听</a>
+      </div>
+      <div class="course-card reveal">
+        <div class="course-top"><span class="course-ic">🎤</span><span class="course-tag">弹唱</span></div>
+        <h3>民谣弹唱进阶</h3>
+        <p class="desc">和弦转换、扫弦节奏、转调编配，系统搞定「边弹边唱」。</p>
+        <ul class="course-meta">
+          <li>1 对 1 / 小班可选</li>
+          <li>10 节 / 期 · 赠 1 节，含教材</li>
+          <li>送课后练习群答疑</li>
+        </ul>
+        <div class="course-price"><b>¥2400</b><span>/ 期</span></div>
+        <a class="course-btn" href="#booking">了解课程</a>
+      </div>
+      <div class="course-card reveal">
+        <div class="course-top"><span class="course-ic">☕</span><span class="course-tag">成人</span></div>
+        <h3>成人兴趣班</h3>
+        <p class="desc">下班后的治愈时光，晚班 / 周末班灵活约课，圆你一个吉他梦。</p>
+        <ul class="course-meta">
+          <li>3-6 人小班，氛围轻松</li>
+          <li>10 节 / 期 · 赠 1 节，可自由约课</li>
+          <li>零基础 / 进阶分组</li>
+        </ul>
+        <div class="course-price"><b>¥2400</b><span>/ 期</span></div>
+        <a class="course-btn" href="#booking">了解课程</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 师资 -->
+<section id="teachers">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag">TEACHERS</span>
+      <h2 class="sec-title">师资力量</h2>
+      <p class="sec-sub">科班出身 · 演出经验丰富 · 温柔又严格的引路人</p>
+    </div>
+    <div class="teacher-grid">
+      <div class="teacher-card reveal">
+        <div class="avatar av1">牧</div>
+        <h3>陈牧之</h3>
+        <p class="teacher-role">主理人 · 民谣弹唱</p>
+        <p>音乐学院吉他专业，20 年教龄，擅长弹唱编配与舞台表演指导。</p>
+      </div>
+      <div class="teacher-card reveal">
+        <div class="avatar av4">满</div>
+        <h3>苏小满</h3>
+        <p class="teacher-role">少儿启蒙</p>
+        <p>幼教 + 音乐双背景，6 年少儿教学经验，孩子眼中会魔法的老师。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 风采 -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag">GALLERY</span>
+      <h2 class="sec-title">琴房与舞台</h2>
+      <p class="sec-sub">这里不只教琴，还有一群一起玩音乐的人</p>
+    </div>
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="g-item reveal" data-gid="g1"><div class="g-bg gb1"><span class="g-emoji">🎸</span><img class="g-img" alt="" draggable="false"></div><div class="g-cap">琴房一角 · 课堂用琴墙</div><button class="g-upload" type="button" title="拖拽或点击上传照片">📷</button><button class="g-remove" type="button" title="移除照片">✕</button></div>
+      <div class="g-item reveal" data-gid="g2"><div class="g-bg gb2"><span class="g-emoji">👩‍🎓</span><img class="g-img" alt="" draggable="false"></div><div class="g-cap">一对一课堂实拍</div><button class="g-upload" type="button" title="拖拽或点击上传照片">📷</button><button class="g-remove" type="button" title="移除照片">✕</button></div>
+      <div class="g-item reveal" data-gid="g3"><div class="g-bg gb3"><span class="g-emoji">🎤</span><img class="g-img" alt="" draggable="false"></div><div class="g-cap">月度学员沙龙</div><button class="g-upload" type="button" title="拖拽或点击上传照片">📷</button><button class="g-remove" type="button" title="移除照片">✕</button></div>
+      <div class="g-item reveal" data-gid="g4"><div class="g-bg gb4"><span class="g-emoji">🎪</span><img class="g-img" alt="" draggable="false"></div><div class="g-cap">年度专场演出</div><button class="g-upload" type="button" title="拖拽或点击上传照片">📷</button><button class="g-remove" type="button" title="移除照片">✕</button></div>
+      <div class="g-item reveal" data-gid="g5"><div class="g-bg gb5"><span class="g-emoji">🏅</span><img class="g-img" alt="" draggable="false"></div><div class="g-cap">学员合影留念</div><button class="g-upload" type="button" title="拖拽或点击上传照片">📷</button><button class="g-remove" type="button" title="移除照片">✕</button></div>
+      <div class="g-item reveal" data-gid="g6"><div class="g-bg gb6"><span class="g-emoji">🎙️</span><img class="g-img" alt="" draggable="false"></div><div class="g-cap">录音体验 · 结课作品</div><button class="g-upload" type="button" title="拖拽或点击上传照片">📷</button><button class="g-remove" type="button" title="移除照片">✕</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- 收费 -->
+<section id="pricing">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag">PRICING</span>
+      <h2 class="sec-title">收费标准</h2>
+      <p class="sec-sub">明码标价，无隐形消费，报名前可免费试听</p>
+    </div>
+    <div class="price-table reveal">
+      <table>
+        <thead><tr><th>课程</th><th>课时</th><th>整期学费</th><th>说明</th></tr></thead>
+        <tbody>
+          <tr><td>少儿启蒙班</td><td>10 节 + 赠 1 节</td><td class="p-num">¥2400</td><td>6-12 岁 · 3-6 人小班</td></tr>
+          <tr><td>民谣弹唱进阶</td><td>10 节 + 赠 1 节</td><td class="p-num">¥2400</td><td>含教材与课后练习群</td></tr>
+          <tr><td>成人兴趣班</td><td>10 节 + 赠 1 节</td><td class="p-num">¥2400</td><td>晚班 / 周末班灵活约课</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="price-note">🎁 优惠：两人同行 9 折 · 整期报名送教材与免费琴弦保养 · 老学员续课立减 200</p>
+  </div>
+</section>
+
+<!-- 评价 -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag">REVIEWS</span>
+      <h2 class="sec-title">学员说</h2>
+      <p class="sec-sub">每一句好评，都是一次木头的回响</p>
+    </div>
+    <div class="review-grid">
+      <div class="review-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>从零基础到弹唱《晴天》只用了两个月。陈老师特别会拆解难点，每节课都有小目标，回家练琴一点不迷茫。</p>
+        <div class="reviewer"><span class="r-av">宇</span><div><b>小宇</b><small>大学生 · 弹唱进阶</small></div></div>
+      </div>
+      <div class="review-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>孩子在这里学了一年，手型基本功特别扎实，今年考级一次通过！苏老师的课堂像游戏一样有趣，孩子每周都盼着来。</p>
+        <div class="reviewer"><span class="r-av">乐</span><div><b>乐乐妈妈</b><small>少儿启蒙班家长</small></div></div>
+      </div>
+      <div class="review-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>最打动我的是这里的氛围，每周六的学员沙龙能上台练胆。第一次完整弹完《成都》那天，比升职还开心。</p>
+        <div class="reviewer"><span class="r-av">哲</span><div><b>阿哲</b><small>上班族 · 民谣弹唱</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag">FAQ</span>
+      <h2 class="sec-title">常见问题</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item reveal"><summary>完全没有基础，可以学吗？</summary><div class="faq-a">当然可以。我们超过一半的学员都是零基础起步。第一节课会从认识吉他、持琴姿势、右手拨弦开始，老师会根据你的节奏定制进度，请放心大胆地来。</div></details>
+      <details class="faq-item reveal"><summary>多久能学会弹唱一首歌？</summary><div class="faq-a">坚持每周一节课 + 每天 20-30 分钟练习，绝大多数零基础学员 1-2 个月即可完成第一首完整弹唱。学会后，后续歌曲的掌握速度会越来越快。</div></details>
+      <details class="faq-item reveal"><summary>需要自己买吉他吗？</summary><div class="faq-a">不需要。工作室免费提供课堂用琴，试听也无需带琴。等你确定坚持学习后，老师会按预算和手型帮你挑选适合的第一把琴，并赠送调音与保养指导。</div></details>
+      <details class="faq-item reveal"><summary>怎么预约试听？</summary><div class="faq-a">填写下方预约表单、拨打电话或添加微信均可，客服会为你安排最近的开课时间。报名整期课程额外赠 1 节。</div></details>
+      <details class="faq-item reveal"><summary>学费怎么收取？</summary><div class="faq-a">课程统一为 ¥2400 / 期，每期 10 节课，报名赠 1 节。两人同行 9 折，老学员续课立减 200，无其他隐形消费。</div></details>
+      <details class="faq-item reveal"><summary>上课时间怎么安排？</summary><div class="faq-a">工作室营业时间为每天 10:00-18:00。固定班按课表上课，成人班与私教可提前一天灵活约课。</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- 预约 -->
+<section id="booking">
+  <div class="wrap booking-inner">
+    <div class="booking-info">
+      <div class="sec-head" style="text-align:left;margin-bottom:10px">
+        <span class="sec-tag">BOOKING</span>
+        <h2 class="sec-title">预约试听</h2>
+        <p class="sec-sub">留下联系方式，我们会在 24 小时内与你确认上课时间</p>
+      </div>
+      <div class="b-card"><span class="ic">📞</span><div><b>电话咨询</b><span data-ph="tel">加载中…</span></div></div>
+      <div class="b-card"><span class="ic">💬</span><div><b>微信咨询</b><span data-ph="wechat">加载中…</span></div></div>
+      <div class="b-card"><span class="ic">🕙</span><div><b>营业时间</b><span data-ph="hours">加载中…</span></div></div>
+      <div class="b-card"><span class="ic">📍</span><div><b>工作室地址</b><span data-ph="address">加载中…</span></div></div>
+    </div>
+    <form class="booking-form" id="bookingForm" novalidate>
+      <h3>预约试听</h3>
+      <p>免费试听 · 免费提供用琴 · 不满意随时退</p>
+      <div class="form-row">
+        <div class="field"><label for="fName">你的称呼 *</label><input id="fName" type="text" placeholder="怎么称呼你" required></div>
+        <div class="field"><label for="fPhone">手机号 *</label><input id="fPhone" type="tel" placeholder="用于确认上课时间" required></div>
+      </div>
+      <div class="field"><label for="fCourse">意向课程</label>
+        <select id="fCourse">
+          <option>少儿启蒙班</option>
+          <option>民谣弹唱进阶</option>
+          <option>成人兴趣班</option>
+          <option>还没想好，帮我推荐</option>
+        </select>
+      </div>
+      <div class="field"><label for="fMsg">留言（可选）</label><textarea id="fMsg" placeholder="比如：完全零基础 / 想学某首歌 / 方便的上课时间…"></textarea></div>
+      <button class="form-submit" type="submit">🎸 提交预约</button>
+      <p class="form-tip">提交即代表同意我们仅将以上信息用于课程预约联系</p>
+    </form>
+  </div>
+</section>
+
+<!-- 联系 / 二维码 -->
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag">CONTACT</span>
+      <h2 class="sec-title">扫码 · 联系我们</h2>
+      <p class="sec-sub">扫一扫，进入木吉他的世界</p>
+    </div>
+    <div class="contact-grid">
+      <div class="qr-card reveal">
+        <h3>📱 扫码进入本页</h3>
+        <p class="qr-sub">部署到线上后，手机扫码即可打开官网</p>
+        <div class="qr-box">
+          <canvas id="siteQr" width="376" height="376" aria-label="本站二维码"></canvas>
+          <div class="qr-hint" id="siteQrHint" data-eid="qr-hint-1">网站尚未部署到线上时，<br>此处暂不显示二维码<br><br>部署后会自动生成<br>本页网址的二维码</div>
+        </div>
+        <button class="qr-download" id="siteQrDownload">⬇ 保存二维码图片</button>
+      </div>
+      <div class="qr-card reveal">
+        <h3>💬 微信咨询</h3>
+        <p class="qr-sub">扫码添加客服微信，预约试听</p>
+        <div class="qr-box">
+          <canvas id="wechatQr" width="376" height="376" aria-label="微信二维码"></canvas>
+        </div>
+        <p class="qr-sub" style="margin:16px 0 0">微信号：<b data-ph="wechat" style="color:var(--amber-deep)">加载中…</b></p>
+        <button class="qr-download" id="wechatQrDownload">⬇ 保存二维码图片</button>
+      </div>
+    </div>
+    <div class="contact-grid" style="margin-top:22px">
+      <div class="contact-info reveal">
+        <div class="info-row"><span class="ic">📍</span><div><b>工作室地址</b><span data-ph="address">加载中…</span></div></div>
+        <div class="info-row"><span class="ic">🕙</span><div><b>营业时间</b><span data-ph="hours">加载中…</span></div></div>
+      </div>
+      <div class="contact-info reveal">
+        <div class="info-row"><span class="ic">📞</span><div><b>联系电话</b><a data-ph="phone" href="#">加载中…</a></div></div>
+        <div class="info-row"><span class="ic">💬</span><div><b>微信号</b><span data-ph="wechat">加载中…</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-logo">🎸 木吉他工作室</div>
+    <p><span data-eid="footer-line1">让每一块木头都会唱歌 · MUYU GUITAR STUDIO</span><br>© <span id="year">2026</span> <span data-eid="footer-line2">木吉他工作室 · 页面内容为演示数据，请按需修改</span></p>
+    <a class="footer-logout" id="footerLogout" style="display:none">当前登录：<span id="footerWho"></span> · 点此退出登录</a>
+  </div>
+</footer>
+
+<!-- 浮动按钮 -->
+<button class="float-share" id="floatShare" aria-label="分享二维码">📱</button>
+<button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+
+<!-- 移动端底栏 -->
+<div class="mobile-bar">
+  <a data-ph="tel" href="#">📞<span>电话咨询</span></a>
+  <button id="mbWechat">💬<span>微信咨询</span></button>
+  <a class="mb-cta" href="#booking">🎸<span>预约试听</span></a>
+</div>
+
+<!-- 微信弹窗 -->
+<div class="modal" id="wechatModal" role="dialog" aria-modal="true" aria-label="微信咨询">
+  <div class="modal-box">
+    <h3>微信咨询</h3>
+    <p class="m-sub">扫一扫添加客服微信，或搜索微信号 <b data-ph="wechat" style="color:var(--amber-deep)">…</b></p>
+    <div class="qr-box"><canvas id="modalWechatQr" width="376" height="376" aria-label="微信二维码"></canvas></div>
+    <button class="modal-close" id="wechatModalClose">关闭</button>
+  </div>
+</div>
+
+<!-- 分享弹窗 -->
+<div class="modal" id="shareModal" role="dialog" aria-modal="true" aria-label="分享本页">
+  <div class="modal-box">
+    <h3>扫码进入本页</h3>
+    <p class="m-sub">让朋友用手机扫一扫，直接打开官网</p>
+    <div class="qr-box">
+      <canvas id="modalSiteQr" width="376" height="376" aria-label="本站二维码"></canvas>
+      <div class="qr-hint" id="modalSiteQrHint" data-eid="qr-hint-2">网站部署到线上后，<br>此处自动显示本页网址二维码</div>
+    </div>
+    <button class="qr-download" id="modalSiteQrDownload" style="margin-top:16px">⬇ 保存二维码图片</button><br>
+    <button class="modal-close" id="shareModalClose">关闭</button>
+  </div>
+</div>
+
+<!-- 修改记录（电脑端右侧） -->
+<div class="act-panel" id="actPanel">
+  <button class="act-toggle" id="actToggle">🕒 修改记录</button>
+  <div class="act-head"><b>修改记录</b><button class="act-clear" id="actClear">清空</button></div>
+  <div class="act-list" id="actList"><div class="act-empty">暂无修改记录</div></div>
+</div>
+
+<!-- 修改记录（手机端抽屉） -->
+<button class="act-fab" id="actFab" aria-label="修改记录"><span class="badge" id="actFabBadge" style="display:none"></span>🕒</button>
+<div class="act-drawer" id="actDrawer">
+  <div class="ad-head"><b>🕒 修改记录</b><button class="ad-close" id="adClose">✕</button></div>
+  <div class="act-list" id="actDrawerList"><div class="act-empty">暂无修改记录</div></div>
+</div>
+
+<!-- 老板工作台 -->
+<div class="workbench" id="workbench">
+  <div class="wb-head">
+    <h2>👑 老板工作台</h2>
+    <button class="wb-close" id="wbClose" aria-label="关闭">✕</button>
+  </div>
+  <div class="wb-tabs">
+    <button class="on" data-wb="todo">待办 <span id="wbTodoCount"></span></button>
+    <button data-wb="done">已办 <span id="wbDoneCount"></span></button>
+    <button data-wb="settings">设置</button>
+  </div>
+  <div class="wb-body">
+    <div class="wb-panel on" id="wb-todo">
+      <div class="todo-add">
+        <input id="todoTitle" type="text" maxlength="40" placeholder="待办标题（必填）">
+        <textarea id="todoNote" maxlength="200" placeholder="备注（可选）"></textarea>
+        <button id="btnAddTodo">➕ 添加待办</button>
+      </div>
+      <div id="todoList"></div>
+    </div>
+    <div class="wb-panel" id="wb-done">
+      <div id="doneList"></div>
+    </div>
+    <div class="wb-panel" id="wb-settings">
+      <div class="settings-card">
+        <h3>🔑 修改老板密钥</h3>
+        <p>下次登录需使用新密钥，请务必记牢</p>
+        <input id="newKeyInput" type="text" placeholder="输入新密钥（4 位以上）">
+        <button id="btnSaveKey">保存新密钥</button>
+      </div>
+      <div class="settings-card">
+        <h3>📞 联系方式</h3>
+        <p>修改后主界面所有位置同步更新</p>
+        <input id="cfgPhone" type="text" placeholder="联系电话">
+        <input id="cfgWechat" type="text" placeholder="微信号">
+        <input id="cfgAddress" type="text" placeholder="工作室地址">
+        <input id="cfgHours" type="text" placeholder="营业时间">
+        <button id="btnSaveCfg">保存联系方式</button>
+      </div>
+      <div class="settings-card">
+        <h3>🖊 页面编辑</h3>
+        <p>开启后返回主界面，点击任意文字即可直接修改</p>
+        <button id="btnToggleEdit2">开启编辑模式</button>
+      </div>
+      <div class="settings-card">
+        <h3>🔄 恢复默认</h3>
+        <p>恢复页面全部文案为最初默认内容（待办/已办不受影响）</p>
+        <button class="btn-plain" id="btnResetContent">恢复默认页面内容</button>
+      </div>
+      <div class="settings-card">
+        <h3>💥 清空数据</h3>
+        <p>清空本网站全部本地数据（账号、待办、修改记录、页面修改），恢复出厂状态</p>
+        <button class="btn-danger" id="btnWipeAll">清空全部数据</button>
+      </div>
+      <div class="settings-card">
+        <h3>🚪 退出登录</h3>
+        <button class="btn-plain" id="btnLogout2">退出老板登录</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 特殊元素编辑弹窗 -->
+<div class="modal edit-modal" id="editModal" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <h3 id="editModalTitle">编辑内容</h3>
+    <p class="m-sub" id="editModalSub"></p>
+    <textarea id="editModalText" rows="4"></textarea>
+    <div class="em-actions">
+      <button class="em-cancel" id="editModalCancel">取消</button>
+      <button class="em-save" id="editModalSave">保存</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/**
+ * Minified by jsDelivr using Terser v5.37.0.
+ * Original file: /npm/qrcode-generator@1.4.4/qrcode.js
+ *
+ * Do NOT use SRI with dynamically generated files! More information: https://www.jsdelivr.com/using-sri-with-dynamic-files
+ */
+var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],f={},c=function(t,r){o=function(t){for(var r=new Array(t),e=0;e<t;e+=1){r[e]=new Array(t);for(var n=0;n<t;n+=1)r[e][n]=null}return r}(i=4*e+17),l(0,0),l(i-7,0),l(0,i-7),s(),h(),d(t,r),e>=7&&v(t),null==a&&(a=p(e,n,u)),w(a,r)},l=function(t,r){for(var e=-1;e<=7;e+=1)if(!(t+e<=-1||i<=t+e))for(var n=-1;n<=7;n+=1)r+n<=-1||i<=r+n||(o[t+e][r+n]=0<=e&&e<=6&&(0==n||6==n)||0<=n&&n<=6&&(0==e||6==e)||2<=e&&e<=4&&2<=n&&n<=4)},h=function(){for(var t=8;t<i-8;t+=1)null==o[t][6]&&(o[t][6]=t%2==0);for(var r=8;r<i-8;r+=1)null==o[6][r]&&(o[6][r]=r%2==0)},s=function(){for(var t=B.getPatternPosition(e),r=0;r<t.length;r+=1)for(var n=0;n<t.length;n+=1){var i=t[r],a=t[n];if(null==o[i][a])for(var u=-2;u<=2;u+=1)for(var f=-2;f<=2;f+=1)o[i+u][a+f]=-2==u||2==u||-2==f||2==f||0==u&&0==f}},v=function(t){for(var r=B.getBCHTypeNumber(e),n=0;n<18;n+=1){var a=!t&&1==(r>>n&1);o[Math.floor(n/3)][n%3+i-8-3]=a}for(n=0;n<18;n+=1){a=!t&&1==(r>>n&1);o[n%3+i-8-3][Math.floor(n/3)]=a}},d=function(t,r){for(var e=n<<3|r,a=B.getBCHTypeInfo(e),u=0;u<15;u+=1){var f=!t&&1==(a>>u&1);u<6?o[u][8]=f:u<8?o[u+1][8]=f:o[i-15+u][8]=f}for(u=0;u<15;u+=1){f=!t&&1==(a>>u&1);u<8?o[8][i-u-1]=f:u<9?o[8][15-u-1+1]=f:o[8][15-u-1]=f}o[i-8][8]=!t},w=function(t,r){for(var e=-1,n=i-1,a=7,u=0,f=B.getMaskFunction(r),c=i-1;c>0;c-=2)for(6==c&&(c-=1);;){for(var g=0;g<2;g+=1)if(null==o[n][c-g]){var l=!1;u<t.length&&(l=1==(t[u]>>>a&1)),f(n,c-g)&&(l=!l),o[n][c-g]=l,-1==(a-=1)&&(u+=1,a=7)}if((n+=e)<0||i<=n){n-=e,e=-e;break}}},p=function(t,r,e){for(var n=A.getRSBlocks(t,r),o=b(),i=0;i<e.length;i+=1){var a=e[i];o.put(a.getMode(),4),o.put(a.getLength(),B.getLengthInBits(a.getMode(),t)),a.write(o)}var u=0;for(i=0;i<n.length;i+=1)u+=n[i].dataCount;if(o.getLengthInBits()>8*u)throw"code length overflow. ("+o.getLengthInBits()+">"+8*u+")";for(o.getLengthInBits()+4<=8*u&&o.put(0,4);o.getLengthInBits()%8!=0;)o.putBit(!1);for(;!(o.getLengthInBits()>=8*u||(o.put(236,8),o.getLengthInBits()>=8*u));)o.put(17,8);return function(t,r){for(var e=0,n=0,o=0,i=new Array(r.length),a=new Array(r.length),u=0;u<r.length;u+=1){var f=r[u].dataCount,c=r[u].totalCount-f;n=Math.max(n,f),o=Math.max(o,c),i[u]=new Array(f);for(var g=0;g<i[u].length;g+=1)i[u][g]=255&t.getBuffer()[g+e];e+=f;var l=B.getErrorCorrectPolynomial(c),h=k(i[u],l.getLength()-1).mod(l);for(a[u]=new Array(l.getLength()-1),g=0;g<a[u].length;g+=1){var s=g+h.getLength()-a[u].length;a[u][g]=s>=0?h.getAt(s):0}}var v=0;for(g=0;g<r.length;g+=1)v+=r[g].totalCount;var d=new Array(v),w=0;for(g=0;g<n;g+=1)for(u=0;u<r.length;u+=1)g<i[u].length&&(d[w]=i[u][g],w+=1);for(g=0;g<o;g+=1)for(u=0;u<r.length;u+=1)g<a[u].length&&(d[w]=a[u][g],w+=1);return d}(o,n)};f.addData=function(t,r){var e=null;switch(r=r||"Byte"){case"Numeric":e=M(t);break;case"Alphanumeric":e=x(t);break;case"Byte":e=m(t);break;case"Kanji":e=L(t);break;default:throw"mode:"+r}u.push(e),a=null},f.isDark=function(t,r){if(t<0||i<=t||r<0||i<=r)throw t+","+r;return o[t][r]},f.getModuleCount=function(){return i},f.make=function(){if(e<1){for(var t=1;t<40;t++){for(var r=A.getRSBlocks(t,n),o=b(),i=0;i<u.length;i++){var a=u[i];o.put(a.getMode(),4),o.put(a.getLength(),B.getLengthInBits(a.getMode(),t)),a.write(o)}var g=0;for(i=0;i<r.length;i++)g+=r[i].dataCount;if(o.getLengthInBits()<=8*g)break}e=t}c(!1,function(){for(var t=0,r=0,e=0;e<8;e+=1){c(!0,e);var n=B.getLostPoint(f);(0==e||t>n)&&(t=n,r=e)}return r}())},f.createTableTag=function(t,r){t=t||2;var e="";e+='<table style="',e+=" border-width: 0px; border-style: none;",e+=" border-collapse: collapse;",e+=" padding: 0px; margin: "+(r=void 0===r?4*t:r)+"px;",e+='">',e+="<tbody>";for(var n=0;n<f.getModuleCount();n+=1){e+="<tr>";for(var o=0;o<f.getModuleCount();o+=1)e+='<td style="',e+=" border-width: 0px; border-style: none;",e+=" border-collapse: collapse;",e+=" padding: 0px; margin: 0px;",e+=" width: "+t+"px;",e+=" height: "+t+"px;",e+=" background-color: ",e+=f.isDark(n,o)?"#000000":"#ffffff",e+=";",e+='"/>';e+="</tr>"}return e+="</tbody>",e+="</table>"},f.createSvgTag=function(t,r,e,n){var o={};"object"==typeof arguments[0]&&(t=(o=arguments[0]).cellSize,r=o.margin,e=o.alt,n=o.title),t=t||2,r=void 0===r?4*t:r,(e="string"==typeof e?{text:e}:e||{}).text=e.text||null,e.id=e.text?e.id||"qrcode-description":null,(n="string"==typeof n?{text:n}:n||{}).text=n.text||null,n.id=n.text?n.id||"qrcode-title":null;var i,a,u,c,g=f.getModuleCount()*t+2*r,l="";for(c="l"+t+",0 0,"+t+" -"+t+",0 0,-"+t+"z ",l+='<svg version="1.1" xmlns="http://www.w3.org/2000/svg"',l+=o.scalable?"":' width="'+g+'px" height="'+g+'px"',l+=' viewBox="0 0 '+g+" "+g+'" ',l+=' preserveAspectRatio="xMinYMin meet"',l+=n.text||e.text?' role="img" aria-labelledby="'+y([n.id,e.id].join(" ").trim())+'"':"",l+=">",l+=n.text?'<title id="'+y(n.id)+'">'+y(n.text)+"</title>":"",l+=e.text?'<description id="'+y(e.id)+'">'+y(e.text)+"</description>":"",l+='<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>',l+='<path d="',a=0;a<f.getModuleCount();a+=1)for(u=a*t+r,i=0;i<f.getModuleCount();i+=1)f.isDark(a,i)&&(l+="M"+(i*t+r)+","+u+c);return l+='" stroke="transparent" fill="black"/>',l+="</svg>"},f.createDataURL=function(t,r){t=t||2,r=void 0===r?4*t:r;var e=f.getModuleCount()*t+2*r,n=r,o=e-r;return I(e,e,(function(r,e){if(n<=r&&r<o&&n<=e&&e<o){var i=Math.floor((r-n)/t),a=Math.floor((e-n)/t);return f.isDark(a,i)?0:1}return 1}))},f.createImgTag=function(t,r,e){t=t||2,r=void 0===r?4*t:r;var n=f.getModuleCount()*t+2*r,o="";return o+="<img",o+=' src="',o+=f.createDataURL(t,r),o+='"',o+=' width="',o+=n,o+='"',o+=' height="',o+=n,o+='"',e&&(o+=' alt="',o+=y(e),o+='"'),o+="/>"};var y=function(t){for(var r="",e=0;e<t.length;e+=1){var n=t.charAt(e);switch(n){case"<":r+="&lt;";break;case">":r+="&gt;";break;case"&":r+="&amp;";break;case'"':r+="&quot;";break;default:r+=n}}return r};return f.createASCII=function(t,r){if((t=t||1)<2)return function(t){t=void 0===t?2:t;var r,e,n,o,i,a=1*f.getModuleCount()+2*t,u=t,c=a-t,g={"██":"█","█ ":"▀"," █":"▄","  ":" "},l={"██":"▀","█ ":"▀"," █":" ","  ":" "},h="";for(r=0;r<a;r+=2){for(n=Math.floor((r-u)/1),o=Math.floor((r+1-u)/1),e=0;e<a;e+=1)i="█",u<=e&&e<c&&u<=r&&r<c&&f.isDark(n,Math.floor((e-u)/1))&&(i=" "),u<=e&&e<c&&u<=r+1&&r+1<c&&f.isDark(o,Math.floor((e-u)/1))?i+=" ":i+="█",h+=t<1&&r+1>=c?l[i]:g[i];h+="\n"}return a%2&&t>0?h.substring(0,h.length-a-1)+Array(a+1).join("▀"):h.substring(0,h.length-1)}(r);t-=1,r=void 0===r?2*t:r;var e,n,o,i,a=f.getModuleCount()*t+2*r,u=r,c=a-r,g=Array(t+1).join("██"),l=Array(t+1).join("  "),h="",s="";for(e=0;e<a;e+=1){for(o=Math.floor((e-u)/t),s="",n=0;n<a;n+=1)i=1,u<=n&&n<c&&u<=e&&e<c&&f.isDark(o,Math.floor((n-u)/t))&&(i=0),s+=i?g:l;for(o=0;o<t;o+=1)h+=s+"\n"}return h.substring(0,h.length-1)},f.renderTo2dContext=function(t,r){r=r||2;for(var e=f.getModuleCount(),n=0;n<e;n++)for(var o=0;o<e;o++)t.fillStyle=f.isDark(n,o)?"black":"white",t.fillRect(n*r,o*r,r,r)},f};t.stringToBytes=(t.stringToBytesFuncs={default:function(t){for(var r=[],e=0;e<t.length;e+=1){var n=t.charCodeAt(e);r.push(255&n)}return r}}).default,t.createStringToBytes=function(t,r){var e=function(){for(var e=S(t),n=function(){var t=e.read();if(-1==t)throw"eof";return t},o=0,i={};;){var a=e.read();if(-1==a)break;var u=n(),f=n()<<8|n();i[String.fromCharCode(a<<8|u)]=f,o+=1}if(o!=r)throw o+" != "+r;return i}(),n="?".charCodeAt(0);return function(t){for(var r=[],o=0;o<t.length;o+=1){var i=t.charCodeAt(o);if(i<128)r.push(i);else{var a=e[t.charAt(o)];"number"==typeof a?(255&a)==a?r.push(a):(r.push(a>>>8),r.push(255&a)):r.push(n)}}return r}};var r,e,n,o,i,a=1,u=2,f=4,c=8,g={L:1,M:0,Q:3,H:2},l=0,h=1,s=2,v=3,d=4,w=5,p=6,y=7,B=(r=[[],[6,18],[6,22],[6,26],[6,30],[6,34],[6,22,38],[6,24,42],[6,26,46],[6,28,50],[6,30,54],[6,32,58],[6,34,62],[6,26,46,66],[6,26,48,70],[6,26,50,74],[6,30,54,78],[6,30,56,82],[6,30,58,86],[6,34,62,90],[6,28,50,72,94],[6,26,50,74,98],[6,30,54,78,102],[6,28,54,80,106],[6,32,58,84,110],[6,30,58,86,114],[6,34,62,90,118],[6,26,50,74,98,122],[6,30,54,78,102,126],[6,26,52,78,104,130],[6,30,56,82,108,134],[6,34,60,86,112,138],[6,30,58,86,114,142],[6,34,62,90,118,146],[6,30,54,78,102,126,150],[6,24,50,76,102,128,154],[6,28,54,80,106,132,158],[6,32,58,84,110,136,162],[6,26,54,82,110,138,166],[6,30,58,86,114,142,170]],e=1335,n=7973,i=function(t){for(var r=0;0!=t;)r+=1,t>>>=1;return r},(o={}).getBCHTypeInfo=function(t){for(var r=t<<10;i(r)-i(e)>=0;)r^=e<<i(r)-i(e);return 21522^(t<<10|r)},o.getBCHTypeNumber=function(t){for(var r=t<<12;i(r)-i(n)>=0;)r^=n<<i(r)-i(n);return t<<12|r},o.getPatternPosition=function(t){return r[t-1]},o.getMaskFunction=function(t){switch(t){case l:return function(t,r){return(t+r)%2==0};case h:return function(t,r){return t%2==0};case s:return function(t,r){return r%3==0};case v:return function(t,r){return(t+r)%3==0};case d:return function(t,r){return(Math.floor(t/2)+Math.floor(r/3))%2==0};case w:return function(t,r){return t*r%2+t*r%3==0};case p:return function(t,r){return(t*r%2+t*r%3)%2==0};case y:return function(t,r){return(t*r%3+(t+r)%2)%2==0};default:throw"bad maskPattern:"+t}},o.getErrorCorrectPolynomial=function(t){for(var r=k([1],0),e=0;e<t;e+=1)r=r.multiply(k([1,C.gexp(e)],0));return r},o.getLengthInBits=function(t,r){if(1<=r&&r<10)switch(t){case a:return 10;case u:return 9;case f:case c:return 8;default:throw"mode:"+t}else if(r<27)switch(t){case a:return 12;case u:return 11;case f:return 16;case c:return 10;default:throw"mode:"+t}else{if(!(r<41))throw"type:"+r;switch(t){case a:return 14;case u:return 13;case f:return 16;case c:return 12;default:throw"mode:"+t}}},o.getLostPoint=function(t){for(var r=t.getModuleCount(),e=0,n=0;n<r;n+=1)for(var o=0;o<r;o+=1){for(var i=0,a=t.isDark(n,o),u=-1;u<=1;u+=1)if(!(n+u<0||r<=n+u))for(var f=-1;f<=1;f+=1)o+f<0||r<=o+f||0==u&&0==f||a==t.isDark(n+u,o+f)&&(i+=1);i>5&&(e+=3+i-5)}for(n=0;n<r-1;n+=1)for(o=0;o<r-1;o+=1){var c=0;t.isDark(n,o)&&(c+=1),t.isDark(n+1,o)&&(c+=1),t.isDark(n,o+1)&&(c+=1),t.isDark(n+1,o+1)&&(c+=1),0!=c&&4!=c||(e+=3)}for(n=0;n<r;n+=1)for(o=0;o<r-6;o+=1)t.isDark(n,o)&&!t.isDark(n,o+1)&&t.isDark(n,o+2)&&t.isDark(n,o+3)&&t.isDark(n,o+4)&&!t.isDark(n,o+5)&&t.isDark(n,o+6)&&(e+=40);for(o=0;o<r;o+=1)for(n=0;n<r-6;n+=1)t.isDark(n,o)&&!t.isDark(n+1,o)&&t.isDark(n+2,o)&&t.isDark(n+3,o)&&t.isDark(n+4,o)&&!t.isDark(n+5,o)&&t.isDark(n+6,o)&&(e+=40);var g=0;for(o=0;o<r;o+=1)for(n=0;n<r;n+=1)t.isDark(n,o)&&(g+=1);return e+=Math.abs(100*g/r/r-50)/5*10},o),C=function(){for(var t=new Array(256),r=new Array(256),e=0;e<8;e+=1)t[e]=1<<e;for(e=8;e<256;e+=1)t[e]=t[e-4]^t[e-5]^t[e-6]^t[e-8];for(e=0;e<255;e+=1)r[t[e]]=e;var n={glog:function(t){if(t<1)throw"glog("+t+")";return r[t]},gexp:function(r){for(;r<0;)r+=255;for(;r>=256;)r-=255;return t[r]}};return n}();function k(t,r){if(void 0===t.length)throw t.length+"/"+r;var e=function(){for(var e=0;e<t.length&&0==t[e];)e+=1;for(var n=new Array(t.length-e+r),o=0;o<t.length-e;o+=1)n[o]=t[o+e];return n}(),n={getAt:function(t){return e[t]},getLength:function(){return e.length},multiply:function(t){for(var r=new Array(n.getLength()+t.getLength()-1),e=0;e<n.getLength();e+=1)for(var o=0;o<t.getLength();o+=1)r[e+o]^=C.gexp(C.glog(n.getAt(e))+C.glog(t.getAt(o)));return k(r,0)},mod:function(t){if(n.getLength()-t.getLength()<0)return n;for(var r=C.glog(n.getAt(0))-C.glog(t.getAt(0)),e=new Array(n.getLength()),o=0;o<n.getLength();o+=1)e[o]=n.getAt(o);for(o=0;o<t.getLength();o+=1)e[o]^=C.gexp(C.glog(t.getAt(o))+r);return k(e,0).mod(t)}};return n}var A=function(){var t=[[1,26,19],[1,26,16],[1,26,13],[1,26,9],[1,44,34],[1,44,28],[1,44,22],[1,44,16],[1,70,55],[1,70,44],[2,35,17],[2,35,13],[1,100,80],[2,50,32],[2,50,24],[4,25,9],[1,134,108],[2,67,43],[2,33,15,2,34,16],[2,33,11,2,34,12],[2,86,68],[4,43,27],[4,43,19],[4,43,15],[2,98,78],[4,49,31],[2,32,14,4,33,15],[4,39,13,1,40,14],[2,121,97],[2,60,38,2,61,39],[4,40,18,2,41,19],[4,40,14,2,41,15],[2,146,116],[3,58,36,2,59,37],[4,36,16,4,37,17],[4,36,12,4,37,13],[2,86,68,2,87,69],[4,69,43,1,70,44],[6,43,19,2,44,20],[6,43,15,2,44,16],[4,101,81],[1,80,50,4,81,51],[4,50,22,4,51,23],[3,36,12,8,37,13],[2,116,92,2,117,93],[6,58,36,2,59,37],[4,46,20,6,47,21],[7,42,14,4,43,15],[4,133,107],[8,59,37,1,60,38],[8,44,20,4,45,21],[12,33,11,4,34,12],[3,145,115,1,146,116],[4,64,40,5,65,41],[11,36,16,5,37,17],[11,36,12,5,37,13],[5,109,87,1,110,88],[5,65,41,5,66,42],[5,54,24,7,55,25],[11,36,12,7,37,13],[5,122,98,1,123,99],[7,73,45,3,74,46],[15,43,19,2,44,20],[3,45,15,13,46,16],[1,135,107,5,136,108],[10,74,46,1,75,47],[1,50,22,15,51,23],[2,42,14,17,43,15],[5,150,120,1,151,121],[9,69,43,4,70,44],[17,50,22,1,51,23],[2,42,14,19,43,15],[3,141,113,4,142,114],[3,70,44,11,71,45],[17,47,21,4,48,22],[9,39,13,16,40,14],[3,135,107,5,136,108],[3,67,41,13,68,42],[15,54,24,5,55,25],[15,43,15,10,44,16],[4,144,116,4,145,117],[17,68,42],[17,50,22,6,51,23],[19,46,16,6,47,17],[2,139,111,7,140,112],[17,74,46],[7,54,24,16,55,25],[34,37,13],[4,151,121,5,152,122],[4,75,47,14,76,48],[11,54,24,14,55,25],[16,45,15,14,46,16],[6,147,117,4,148,118],[6,73,45,14,74,46],[11,54,24,16,55,25],[30,46,16,2,47,17],[8,132,106,4,133,107],[8,75,47,13,76,48],[7,54,24,22,55,25],[22,45,15,13,46,16],[10,142,114,2,143,115],[19,74,46,4,75,47],[28,50,22,6,51,23],[33,46,16,4,47,17],[8,152,122,4,153,123],[22,73,45,3,74,46],[8,53,23,26,54,24],[12,45,15,28,46,16],[3,147,117,10,148,118],[3,73,45,23,74,46],[4,54,24,31,55,25],[11,45,15,31,46,16],[7,146,116,7,147,117],[21,73,45,7,74,46],[1,53,23,37,54,24],[19,45,15,26,46,16],[5,145,115,10,146,116],[19,75,47,10,76,48],[15,54,24,25,55,25],[23,45,15,25,46,16],[13,145,115,3,146,116],[2,74,46,29,75,47],[42,54,24,1,55,25],[23,45,15,28,46,16],[17,145,115],[10,74,46,23,75,47],[10,54,24,35,55,25],[19,45,15,35,46,16],[17,145,115,1,146,116],[14,74,46,21,75,47],[29,54,24,19,55,25],[11,45,15,46,46,16],[13,145,115,6,146,116],[14,74,46,23,75,47],[44,54,24,7,55,25],[59,46,16,1,47,17],[12,151,121,7,152,122],[12,75,47,26,76,48],[39,54,24,14,55,25],[22,45,15,41,46,16],[6,151,121,14,152,122],[6,75,47,34,76,48],[46,54,24,10,55,25],[2,45,15,64,46,16],[17,152,122,4,153,123],[29,74,46,14,75,47],[49,54,24,10,55,25],[24,45,15,46,46,16],[4,152,122,18,153,123],[13,74,46,32,75,47],[48,54,24,14,55,25],[42,45,15,32,46,16],[20,147,117,4,148,118],[40,75,47,7,76,48],[43,54,24,22,55,25],[10,45,15,67,46,16],[19,148,118,6,149,119],[18,75,47,31,76,48],[34,54,24,34,55,25],[20,45,15,61,46,16]],r=function(t,r){var e={};return e.totalCount=t,e.dataCount=r,e},e={};return e.getRSBlocks=function(e,n){var o=function(r,e){switch(e){case g.L:return t[4*(r-1)+0];case g.M:return t[4*(r-1)+1];case g.Q:return t[4*(r-1)+2];case g.H:return t[4*(r-1)+3];default:return}}(e,n);if(void 0===o)throw"bad rs block @ typeNumber:"+e+"/errorCorrectionLevel:"+n;for(var i=o.length/3,a=[],u=0;u<i;u+=1)for(var f=o[3*u+0],c=o[3*u+1],l=o[3*u+2],h=0;h<f;h+=1)a.push(r(c,l));return a},e}(),b=function(){var t=[],r=0,e={getBuffer:function(){return t},getAt:function(r){var e=Math.floor(r/8);return 1==(t[e]>>>7-r%8&1)},put:function(t,r){for(var n=0;n<r;n+=1)e.putBit(1==(t>>>r-n-1&1))},getLengthInBits:function(){return r},putBit:function(e){var n=Math.floor(r/8);t.length<=n&&t.push(0),e&&(t[n]|=128>>>r%8),r+=1}};return e},M=function(t){var r=a,e=t,n={getMode:function(){return r},getLength:function(t){return e.length},write:function(t){for(var r=e,n=0;n+2<r.length;)t.put(o(r.substring(n,n+3)),10),n+=3;n<r.length&&(r.length-n==1?t.put(o(r.substring(n,n+1)),4):r.length-n==2&&t.put(o(r.substring(n,n+2)),7))}},o=function(t){for(var r=0,e=0;e<t.length;e+=1)r=10*r+i(t.charAt(e));return r},i=function(t){if("0"<=t&&t<="9")return t.charCodeAt(0)-"0".charCodeAt(0);throw"illegal char :"+t};return n},x=function(t){var r=u,e=t,n={getMode:function(){return r},getLength:function(t){return e.length},write:function(t){for(var r=e,n=0;n+1<r.length;)t.put(45*o(r.charAt(n))+o(r.charAt(n+1)),11),n+=2;n<r.length&&t.put(o(r.charAt(n)),6)}},o=function(t){if("0"<=t&&t<="9")return t.charCodeAt(0)-"0".charCodeAt(0);if("A"<=t&&t<="Z")return t.charCodeAt(0)-"A".charCodeAt(0)+10;switch(t){case" ":return 36;case"$":return 37;case"%":return 38;case"*":return 39;case"+":return 40;case"-":return 41;case".":return 42;case"/":return 43;case":":return 44;default:throw"illegal char :"+t}};return n},m=function(r){var e=f,n=t.stringToBytes(r),o={getMode:function(){return e},getLength:function(t){return n.length},write:function(t){for(var r=0;r<n.length;r+=1)t.put(n[r],8)}};return o},L=function(r){var e=c,n=t.stringToBytesFuncs.SJIS;if(!n)throw"sjis not supported.";!function(){var t=n("友");if(2!=t.length||38726!=(t[0]<<8|t[1]))throw"sjis not supported."}();var o=n(r),i={getMode:function(){return e},getLength:function(t){return~~(o.length/2)},write:function(t){for(var r=o,e=0;e+1<r.length;){var n=(255&r[e])<<8|255&r[e+1];if(33088<=n&&n<=40956)n-=33088;else{if(!(57408<=n&&n<=60351))throw"illegal char at "+(e+1)+"/"+n;n-=49472}n=192*(n>>>8&255)+(255&n),t.put(n,13),e+=2}if(e<r.length)throw"illegal char at "+(e+1)}};return i},D=function(){var t=[],r={writeByte:function(r){t.push(255&r)},writeShort:function(t){r.writeByte(t),r.writeByte(t>>>8)},writeBytes:function(t,e,n){e=e||0,n=n||t.length;for(var o=0;o<n;o+=1)r.writeByte(t[o+e])},writeString:function(t){for(var e=0;e<t.length;e+=1)r.writeByte(t.charCodeAt(e))},toByteArray:function(){return t},toString:function(){var r="";r+="[";for(var e=0;e<t.length;e+=1)e>0&&(r+=","),r+=t[e];return r+="]"}};return r},S=function(t){var r=t,e=0,n=0,o=0,i={read:function(){for(;o<8;){if(e>=r.length){if(0==o)return-1;throw"unexpected end of file./"+o}var t=r.charAt(e);if(e+=1,"="==t)return o=0,-1;t.match(/^\s$/)||(n=n<<6|a(t.charCodeAt(0)),o+=6)}var i=n>>>o-8&255;return o-=8,i}},a=function(t){if(65<=t&&t<=90)return t-65;if(97<=t&&t<=122)return t-97+26;if(48<=t&&t<=57)return t-48+52;if(43==t)return 62;if(47==t)return 63;throw"c:"+t};return i},I=function(t,r,e){for(var n=function(t,r){var e=t,n=r,o=new Array(t*r),i={setPixel:function(t,r,n){o[r*e+t]=n},write:function(t){t.writeString("GIF87a"),t.writeShort(e),t.writeShort(n),t.writeByte(128),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(255),t.writeByte(255),t.writeByte(255),t.writeString(","),t.writeShort(0),t.writeShort(0),t.writeShort(e),t.writeShort(n),t.writeByte(0);var r=a(2);t.writeByte(2);for(var o=0;r.length-o>255;)t.writeByte(255),t.writeBytes(r,o,255),o+=255;t.writeByte(r.length-o),t.writeBytes(r,o,r.length-o),t.writeByte(0),t.writeString(";")}},a=function(t){for(var r=1<<t,e=1+(1<<t),n=t+1,i=u(),a=0;a<r;a+=1)i.add(String.fromCharCode(a));i.add(String.fromCharCode(r)),i.add(String.fromCharCode(e));var f,c,g,l=D(),h=(f=l,c=0,g=0,{write:function(t,r){if(t>>>r!=0)throw"length over";for(;c+r>=8;)f.writeByte(255&(t<<c|g)),r-=8-c,t>>>=8-c,g=0,c=0;g|=t<<c,c+=r},flush:function(){c>0&&f.writeByte(g)}});h.write(r,n);var s=0,v=String.fromCharCode(o[s]);for(s+=1;s<o.length;){var d=String.fromCharCode(o[s]);s+=1,i.contains(v+d)?v+=d:(h.write(i.indexOf(v),n),i.size()<4095&&(i.size()==1<<n&&(n+=1),i.add(v+d)),v=d)}return h.write(i.indexOf(v),n),h.write(e,n),h.flush(),l.toByteArray()},u=function(){var t={},r=0,e={add:function(n){if(e.contains(n))throw"dup key:"+n;t[n]=r,r+=1},size:function(){return r},indexOf:function(r){return t[r]},contains:function(r){return void 0!==t[r]}};return e};return i}(t,r),o=0;o<r;o+=1)for(var i=0;i<t;i+=1)n.setPixel(i,o,e(i,o));var a=D();n.write(a);for(var u=function(){var t=0,r=0,e=0,n="",o={},i=function(t){n+=String.fromCharCode(a(63&t))},a=function(t){if(t<0);else{if(t<26)return 65+t;if(t<52)return t-26+97;if(t<62)return t-52+48;if(62==t)return 43;if(63==t)return 47}throw"n:"+t};return o.writeByte=function(n){for(t=t<<8|255&n,r+=8,e+=1;r>=6;)i(t>>>r-6),r-=6},o.flush=function(){if(r>0&&(i(t<<6-r),t=0,r=0),e%3!=0)for(var o=3-e%3,a=0;a<o;a+=1)n+="="},o.toString=function(){return n},o}(),f=a.toByteArray(),c=0;c<f.length;c+=1)u.writeByte(f[c]);return u.flush(),"data:image/gif;base64,"+u};return t}();qrcode.stringToBytesFuncs["UTF-8"]=function(t){return function(t){for(var r=[],e=0;e<t.length;e++){var n=t.charCodeAt(e);n<128?r.push(n):n<2048?r.push(192|n>>6,128|63&n):n<55296||n>=57344?r.push(224|n>>12,128|n>>6&63,128|63&n):(e++,n=65536+((1023&n)<<10|1023&t.charCodeAt(e)),r.push(240|n>>18,128|n>>12&63,128|n>>6&63,128|63&n))}return r}(t)},function(t){"function"==typeof define&&define.amd?define([],t):"object"==typeof exports&&(module.exports=t())}((function(){return qrcode}));
+//# sourceMappingURL=/sm/26b4b0d0b1e283d6b3ec9857ac597d7a60c76ac17be1ef4c965f03086de426bb.map
+</script>
+<script>
+/* ==================== 站点配置 ==================== */
+/* 默认配置：老板登录后可在「设置」里修改联系方式，修改保存在本机浏览器 */
+const CONFIG_DEFAULTS = {
+  phone: '18510557712',              // 联系电话
+  wechatId: 'muyu-guitar',           // 微信号（展示用）
+  // 微信二维码：留空 wechatQRImage 时，用 wechatQRText 自动生成占位二维码；
+  // 有真实客服二维码图片时，把它放进网站目录并填写文件名，例如 'wechat-qr.png'
+  wechatQRImage: '',
+  wechatQRText: 'WECHAT:muyu-guitar', // 占位二维码内容（会扫出一段文字）
+  address: '北京市西城区宣武门西大街 91 号',
+  hours: '每天 10:00 - 18:00',
+};
+/* 内容版本：升级时清理旧版本的本地修改，确保新内容正常显示 */
+const CONTENT_VERSION = 2;
+if(lsGet('muyu_content_version', 1) < CONTENT_VERSION){
+  ['muyu_text_overrides','muyu_special','muyu_config'].forEach(k=>localStorage.removeItem(k));
+  lsSet('muyu_content_version', CONTENT_VERSION);
+}
+const CONFIG = Object.assign({}, CONFIG_DEFAULTS, lsGet('muyu_config', {}));
+function saveConfig(){
+  lsSet('muyu_config', {
+    phone: CONFIG.phone,
+    wechatId: CONFIG.wechatId,
+    address: CONFIG.address,
+    hours: CONFIG.hours,
+  });
+}
+
+/* ==================== 配置填充 ==================== */
+function $(s){ return document.querySelector(s); }
+function $$(s){ return document.querySelectorAll(s); }
+function fillConfig(){
+  $$('[data-ph="tel"]').forEach(el=>{
+    if(el.tagName==='A') el.href='tel:'+CONFIG.phone;
+    if(el.textContent==='加载中…') el.textContent = CONFIG.phone;
+  });
+  $$('[data-ph="phone"]').forEach(el=>{ el.href='tel:'+CONFIG.phone; el.textContent=CONFIG.phone; });
+  $$('[data-ph="wechat"]').forEach(el=>{ el.textContent=CONFIG.wechatId; });
+  $$('[data-ph="address"]').forEach(el=>{ el.textContent=CONFIG.address; });
+  $$('[data-ph="hours"]').forEach(el=>{ el.textContent=CONFIG.hours; });
+  $('#year').textContent = new Date().getFullYear();
+}
+fillConfig();
+
+/* ==================== 二维码绘制 ==================== */
+function drawGuitarLogo(ctx, x, y, s){
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.scale(s / 100, s / 100);
+  ctx.fillStyle = '#6b4423';
+  ctx.beginPath();
+  ctx.ellipse(0, 12, 30, 36, 0, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.fillStyle = '#f7ead2';
+  ctx.beginPath(); ctx.arc(0, 12, 9, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = '#6b4423';
+  ctx.fillRect(-4, -40, 8, 56);
+  ctx.fillRect(-8, -56, 16, 18);
+  ctx.restore();
+}
+function renderQR(canvas, text){
+  const ctx = canvas.getContext('2d');
+  const size = canvas.width;
+  ctx.fillStyle = '#ffffff';
+  ctx.fillRect(0, 0, size, size);
+  if(!text){ return; }
+  const qr = qrcode(0, 'H');           // 自动版本 + 最高纠错等级
+  qr.addData(text);
+  qr.make();
+  const n = qr.getModuleCount();
+  const cell = Math.floor(size / n);
+  const offset = Math.floor((size - n * cell) / 2);
+  ctx.fillStyle = '#33210f';
+  for(let r = 0; r < n; r++){
+    for(let c = 0; c < n; c++){
+      if(qr.isDark(r, c)){
+        ctx.fillRect(offset + c * cell, offset + r * cell, cell, cell);
+      }
+    }
+  }
+  // 中心木质吉他 logo
+  const logo = Math.floor(size * 0.2);
+  const lx = (size - logo) / 2, ly = (size - logo) / 2;
+  ctx.fillStyle = '#fffdf6';
+  ctx.fillRect(lx, ly, logo, logo);
+  ctx.strokeStyle = '#e7dbc4'; ctx.lineWidth = 2;
+  ctx.strokeRect(lx + 1, ly + 1, logo - 2, logo - 2);
+  drawGuitarLogo(ctx, size / 2, size / 2, logo * 0.62);
+}
+function currentUrl(){
+  if(location.protocol === 'file:') return '';   // 本地文件无可用链接
+  return location.href;
+}
+function renderAllQr(){
+  renderQR($('#wechatQr'), CONFIG.wechatQRImage ? '' : CONFIG.wechatQRText);
+  renderQR($('#modalWechatQr'), CONFIG.wechatQRImage ? '' : CONFIG.wechatQRText);
+  const url = currentUrl();
+  renderQR($('#siteQr'), url);
+  renderQR($('#modalSiteQr'), url);
+  $('#siteQrHint').classList.toggle('hidden', !!url);
+  $('#modalSiteQrHint').classList.toggle('hidden', !!url);
+}
+function downloadQr(canvas, filename){
+  const a = document.createElement('a');
+  a.href = canvas.toDataURL('image/png');
+  a.download = filename;
+  a.click();
+}
+$('#siteQrDownload').addEventListener('click', ()=>{
+  if(!currentUrl()){ toast('请先把网站部署到线上，再下载二维码'); return; }
+  downloadQr($('#siteQr'), '木吉他工作室-官网二维码.png');
+  toast('二维码已开始下载');
+});
+$('#wechatQrDownload').addEventListener('click', ()=>{
+  if(CONFIG.wechatQRImage){ toast('已配置真实二维码图片，请直接保存图片文件'); return; }
+  downloadQr($('#wechatQr'), '木吉他工作室-微信二维码.png');
+  toast('二维码已开始下载');
+});
+$('#modalSiteQrDownload').addEventListener('click', ()=>{
+  if(!currentUrl()){ toast('请先把网站部署到线上，再下载二维码'); return; }
+  downloadQr($('#modalSiteQr'), '木吉他工作室-官网二维码.png');
+});
+
+/* ==================== 导航 ==================== */
+const nav = $('#nav');
+const backTop = $('#backTop');
+window.addEventListener('scroll', ()=>{
+  nav.classList.toggle('scrolled', window.scrollY > 10);
+  backTop.classList.toggle('show', window.scrollY > 500);
+}, { passive:true });
+backTop.addEventListener('click', ()=> window.scrollTo({ top:0, behavior:'smooth' }));
+
+const hamburger = $('#hamburger');
+const navLinks = $('#navLinks');
+hamburger.addEventListener('click', ()=>{
+  hamburger.classList.toggle('open');
+  navLinks.classList.toggle('mobile-open');
+});
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click', ()=>{
+  hamburger.classList.remove('open');
+  navLinks.classList.remove('mobile-open');
+}));
+
+/* 当前区块高亮 */
+const sections = $$('section[id]');
+const navAnchors = $$('.nav-links a');
+const sectionObserver = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      navAnchors.forEach(a=>a.classList.toggle('active', a.getAttribute('href')==='#'+e.target.id));
+    }
+  });
+}, { rootMargin:'-40% 0px -55% 0px' });
+sections.forEach(s=>sectionObserver.observe(s));
+
+/* ==================== 滚动浮现 & 数字动画 ==================== */
+const revealObserver = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){ e.target.classList.add('visible'); revealObserver.unobserve(e.target); }
+  });
+}, { threshold:.12 });
+$$('.reveal').forEach(el=>revealObserver.observe(el));
+
+function animateCount(el){
+  const target = +el.dataset.count;
+  const dur = 1400, start = performance.now();
+  function tick(now){
+    const p = Math.min((now - start) / dur, 1);
+    const eased = 1 - Math.pow(1 - p, 3);
+    el.textContent = Math.round(target * eased);
+    if(p < 1) requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+const countObserver = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){ animateCount(e.target); countObserver.unobserve(e.target); }
+  });
+}, { threshold:.6 });
+$$('[data-count]').forEach(el=>countObserver.observe(el));
+
+/* ==================== 弹窗 ==================== */
+function openModal(id){ $('#'+id).classList.add('open'); document.body.style.overflow='hidden'; }
+function closeModal(id){ $('#'+id).classList.remove('open'); document.body.style.overflow=''; }
+$('#mbWechat').addEventListener('click', ()=>openModal('wechatModal'));
+$('#wechatModalClose').addEventListener('click', ()=>closeModal('wechatModal'));
+$('#floatShare').addEventListener('click', ()=>openModal('shareModal'));
+$('#shareModalClose').addEventListener('click', ()=>closeModal('shareModal'));
+$$('.modal').forEach(m=>m.addEventListener('click', e=>{ if(e.target===m) closeModal(m.id); }));
+document.addEventListener('keydown', e=>{ if(e.key==='Escape') $$('.modal.open').forEach(m=>closeModal(m.id)); });
+
+/* ==================== toast ==================== */
+let toastTimer = null;
+function toast(msg){
+  const t = $('#toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=>t.classList.remove('show'), 2800);
+}
+
+/* ==================== 预约表单 ==================== */
+$('#bookingForm').addEventListener('submit', e=>{
+  e.preventDefault();
+  const name = $('#fName').value.trim();
+  const phone = $('#fPhone').value.trim();
+  if(!name){ toast('请填写你的称呼'); $('#fName').focus(); return; }
+  if(!/^1[3-9]\d{9}$/.test(phone)){ toast('请填写正确的 11 位手机号'); $('#fPhone').focus(); return; }
+  const course = $('#fCourse').value;
+  const msg = $('#fMsg').value.trim();
+  addTodo({ title: '预约：'+name, note: '手机 '+phone+' · '+course+(msg?' · 留言：'+msg:''), source:'booking' });
+  addActivity('📥 新预约「'+name+'」→ 已加入待办');
+  e.target.reset();
+  toast('🎉 预约成功！客服会在 24 小时内与你确认时间，请留意微信/来电');
+});
+
+/* ==================== 登录 / 注册 / 老板密钥 ==================== */
+const DEFAULT_KEY = 'MUYU@2024';
+function lsGet(k, d){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } }
+function lsSet(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+function getUsers(){ return lsGet('muyu_users', []); }
+function getSession(){ return lsGet('muyu_session', null); }
+function getKey(){ return lsGet('muyu_boss_key', DEFAULT_KEY); }
+function getTodos(){ return lsGet('muyu_todos', []); }
+function getOverrides(){ return lsGet('muyu_text_overrides', {}); }
+function getActivity(){ return lsGet('muyu_activity', []); }
+function nowStr(){ return new Date().toLocaleString('zh-CN', { hour12:false }); }
+function uid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2,7); }
+function esc(s){ return String(s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function trunc(s, n){ s = String(s).replace(/\s+/g,' ').trim(); return s.length > n ? s.slice(0,n)+'…' : s; }
+const PHONE_RE = /^1[3-9]\d{9}$/;
+
+const loginScreen = $('#loginScreen');
+const loginErr = $('#loginErr');
+function showLoginErr(msg){ loginErr.textContent = msg; loginErr.classList.add('on'); }
+function hideLoginErr(){ loginErr.classList.remove('on'); }
+
+$$('.login-tabs button').forEach(btn=>btn.addEventListener('click', ()=>{
+  $$('.login-tabs button').forEach(b=>b.classList.remove('on'));
+  btn.classList.add('on');
+  $$('.login-panel').forEach(p=>p.classList.remove('on'));
+  $('#tab-'+btn.dataset.tab).classList.add('on');
+  hideLoginErr();
+}));
+$$('.login-switch a[data-goto]').forEach(a=>a.addEventListener('click', ()=>{
+  const tab = a.dataset.goto;
+  $$('.login-tabs button').forEach(b=>b.classList.toggle('on', b.dataset.tab===tab));
+  $$('.login-panel').forEach(p=>p.classList.toggle('on', p.id==='tab-'+tab));
+  hideLoginErr();
+}));
+$('#keyEye').addEventListener('click', ()=>{
+  const inp = $('#bossKeyInput');
+  inp.type = inp.type==='password' ? 'text' : 'password';
+});
+$('#loginScreen').addEventListener('keydown', e=>{
+  if(e.key !== 'Enter') return;
+  const id = e.target.id;
+  if(id === 'uLoginPhone') $('#btnUserLogin').click();
+  else if(id === 'uRegNick' || id === 'uRegPhone') $('#btnUserReg').click();
+  else if(id === 'bossKeyInput') $('#btnBossLogin').click();
+});
+
+$('#btnUserLogin').addEventListener('click', ()=>{
+  const phone = $('#uLoginPhone').value.trim();
+  if(!PHONE_RE.test(phone)){ showLoginErr('请输入正确的 11 位手机号'); return; }
+  const user = getUsers().find(u=>u.phone===phone);
+  if(!user){ showLoginErr('该手机号尚未注册，请先注册'); return; }
+  lsSet('muyu_session', { role:'user', nick:user.nick, phone:user.phone, at:nowStr() });
+  enterSite();
+  toast('你好，'+user.nick+'！欢迎来到木吉他工作室');
+});
+$('#btnUserReg').addEventListener('click', ()=>{
+  const nick = $('#uRegNick').value.trim();
+  const phone = $('#uRegPhone').value.trim();
+  if(!nick){ showLoginErr('请填写昵称'); return; }
+  if(nick.length > 12){ showLoginErr('昵称最多 12 个字'); return; }
+  if(!PHONE_RE.test(phone)){ showLoginErr('请输入正确的 11 位手机号'); return; }
+  const users = getUsers();
+  if(users.some(u=>u.phone===phone)){ showLoginErr('该手机号已注册，请直接登录'); return; }
+  users.push({ nick, phone, createdAt: nowStr() });
+  lsSet('muyu_users', users);
+  lsSet('muyu_session', { role:'user', nick, phone, at:nowStr() });
+  enterSite();
+  toast('注册成功！欢迎，'+nick+'🎉');
+});
+$('#btnBossLogin').addEventListener('click', ()=>{
+  const key = $('#bossKeyInput').value.trim();
+  if(!key){ showLoginErr('请输入老板密钥'); return; }
+  if(key !== getKey()){
+    showLoginErr('密钥错误，无法进入');
+    addActivity('❌ 有人尝试用错误密钥登录老板账号');
+    $('#bossKeyInput').value = '';
+    return;
+  }
+  lsSet('muyu_session', { role:'boss', nick:'老板', at:nowStr() });
+  addActivity('👑 老板已登录');
+  enterSite();
+  $('#workbench').classList.add('open');
+  document.body.style.overflow = 'hidden';
+  renderTodos();
+  toast('👑 老板身份验证成功');
+});
+
+function enterSite(){
+  loginScreen.classList.add('hidden');
+  document.body.classList.remove('locked');
+  applyRole();
+}
+function applyRole(){
+  const s = getSession();
+  const isBoss = !!(s && s.role==='boss');
+  document.body.classList.toggle('is-boss', isBoss);
+  setEditMode(false, true);
+  if(s){
+    $('#footerLogout').style.display = '';
+    $('#footerWho').textContent = isBoss ? '老板（密钥登录）' : s.nick;
+  } else {
+    $('#footerLogout').style.display = 'none';
+  }
+  if(isBoss && window.innerWidth > 900) $('#actPanel').classList.add('open');
+  renderActivity();
+  renderTodos();
+  updateTodoCounts();
+}
+function logout(){
+  lsSet('muyu_session', null);
+  $('#bossKeyInput').value = '';
+  document.body.classList.remove('is-boss');
+  setEditMode(false, true);
+  $('#workbench').classList.remove('open');
+  $('#actDrawer').classList.remove('open');
+  $('#actPanel').classList.remove('open');
+  $('#footerLogout').style.display = 'none';
+  document.body.style.overflow = '';
+  document.body.classList.add('locked');
+  loginScreen.classList.remove('hidden');
+}
+$('#footerLogout').addEventListener('click', logout);
+$('#bbLogout').addEventListener('click', logout);
+$('#btnLogout2').addEventListener('click', logout);
+
+/* ==================== 待办 / 已办 ==================== */
+function addTodo(opt){
+  const todos = getTodos();
+  todos.unshift({ id: uid(), title: opt.title, note: opt.note||'', source: opt.source||'manual', status:'todo', createdAt: nowStr() });
+  lsSet('muyu_todos', todos);
+  renderTodos();
+  updateTodoCounts();
+}
+function setTodoStatus(id, status){
+  const todos = getTodos();
+  const t = todos.find(x=>x.id===id);
+  if(!t) return;
+  t.status = status;
+  lsSet('muyu_todos', todos);
+  renderTodos();
+  updateTodoCounts();
+}
+function deleteTodo(id){
+  const todos = getTodos();
+  const t = todos.find(x=>x.id===id);
+  if(!t) return;
+  lsSet('muyu_todos', todos.filter(x=>x.id!==id));
+  renderTodos();
+  updateTodoCounts();
+  addActivity('🗑 删除'+(t.status==='done'?'已办':'待办')+'「'+trunc(t.title,16)+'」');
+}
+function todoItemHtml(t, kind){
+  const badge = kind==='todo'
+    ? '<span class="ti-badge '+(t.source==='booking'?'bk':'hd')+'">'+(t.source==='booking'?'来自预约':'手动添加')+'</span>'
+    : '<span class="ti-badge done">已完成</span>';
+  return '<div class="todo-item" data-id="'+t.id+'">'
+    + '<div class="ti-top"><b>'+esc(t.title)+'</b>'+badge+'</div>'
+    + (t.note ? '<div class="ti-note">'+esc(t.note)+'</div>' : '')
+    + '<div class="ti-time">'+esc(t.createdAt)+'</div>'
+    + '<div class="ti-actions">'
+    + (kind==='todo'
+        ? '<button class="ok" data-act="done">✓ 标记完成</button>'
+        : '<button data-act="undo">↩ 恢复为待办</button>')
+    + '<button class="danger" data-act="del">🗑 删除</button>'
+    + '</div></div>';
+}
+function renderTodos(){
+  const todos = getTodos();
+  const todoArr = todos.filter(t=>t.status==='todo');
+  const doneArr = todos.filter(t=>t.status==='done');
+  $('#todoList').innerHTML = todoArr.length ? todoArr.map(t=>todoItemHtml(t,'todo')).join('') : '<div class="wb-empty">暂无待办<br>用户提交预约会自动出现在这里</div>';
+  $('#doneList').innerHTML = doneArr.length ? doneArr.map(t=>todoItemHtml(t,'done')).join('') : '<div class="wb-empty">暂无已办事项</div>';
+  $('#wbTodoCount').textContent = todoArr.length ? '('+todoArr.length+')' : '';
+  $('#wbDoneCount').textContent = doneArr.length ? '('+doneArr.length+')' : '';
+}
+function updateTodoCounts(){
+  const n = getTodos().filter(t=>t.status==='todo').length;
+  const badge = $('#bbTodoCount');
+  badge.textContent = n;
+  badge.style.display = n ? '' : 'none';
+}
+document.addEventListener('click', e=>{
+  const btn = e.target.closest('.ti-actions button');
+  if(!btn) return;
+  const item = e.target.closest('.todo-item');
+  if(!item) return;
+  const id = item.dataset.id;
+  const act = btn.dataset.act;
+  const todos = getTodos();
+  const t = todos.find(x=>x.id===id);
+  if(!t) return;
+  if(act === 'del'){
+    if(!btn.classList.contains('arm')){
+      btn.classList.add('arm');
+      btn.textContent = '再点一次确认删除';
+      setTimeout(()=>{ btn.classList.remove('arm'); btn.textContent = '🗑 删除'; }, 3000);
+      return;
+    }
+    deleteTodo(id);
+    return;
+  }
+  if(act === 'done'){
+    setTodoStatus(id, 'done');
+    addActivity('✅ 完成待办「'+trunc(t.title,16)+'」');
+  } else if(act === 'undo'){
+    setTodoStatus(id, 'todo');
+    addActivity('↩️ 恢复待办「'+trunc(t.title,16)+'」');
+  }
+});
+$('#btnAddTodo').addEventListener('click', ()=>{
+  const title = $('#todoTitle').value.trim();
+  const note = $('#todoNote').value.trim();
+  if(!title){ toast('请填写待办标题'); return; }
+  addTodo({ title, note, source:'manual' });
+  addActivity('➕ 新增待办「'+trunc(title,16)+'」');
+  $('#todoTitle').value = '';
+  $('#todoNote').value = '';
+  toast('已添加待办');
+});
+
+/* ==================== 工作台 ==================== */
+$('#bbWorkbench').addEventListener('click', ()=>{
+  $('#workbench').classList.add('open');
+  document.body.style.overflow = 'hidden';
+  renderTodos();
+});
+$('#wbClose').addEventListener('click', ()=>{
+  $('#workbench').classList.remove('open');
+  document.body.style.overflow = '';
+});
+$$('.wb-tabs button').forEach(btn=>btn.addEventListener('click', ()=>{
+  $$('.wb-tabs button').forEach(b=>b.classList.remove('on'));
+  btn.classList.add('on');
+  $$('.wb-panel').forEach(p=>p.classList.toggle('on', p.id==='wb-'+btn.dataset.wb));
+}));
+
+/* 修改密钥 */
+$('#btnSaveKey').addEventListener('click', ()=>{
+  const k = $('#newKeyInput').value.trim();
+  if(k.length < 4){ toast('新密钥至少 4 位'); return; }
+  lsSet('muyu_boss_key', k);
+  addActivity('🔑 老板密钥已更新');
+  $('#newKeyInput').value = '';
+  toast('✅ 密钥已更新，下次登录请使用新密钥');
+});
+
+/* 联系方式 */
+function loadCfgForm(){
+  $('#cfgPhone').value = CONFIG.phone;
+  $('#cfgWechat').value = CONFIG.wechatId;
+  $('#cfgAddress').value = CONFIG.address;
+  $('#cfgHours').value = CONFIG.hours;
+}
+$('#btnSaveCfg').addEventListener('click', ()=>{
+  CONFIG.phone = $('#cfgPhone').value.trim() || CONFIG.phone;
+  CONFIG.wechatId = $('#cfgWechat').value.trim() || CONFIG.wechatId;
+  CONFIG.address = $('#cfgAddress').value.trim() || CONFIG.address;
+  CONFIG.hours = $('#cfgHours').value.trim() || CONFIG.hours;
+  saveConfig();
+  fillConfig();
+  renderAllQr();
+  loadCfgForm();
+  addActivity('⚙️ 更新联系方式（电话/微信/地址/营业时间）');
+  toast('✅ 联系方式已更新');
+});
+
+/* 二次确认按钮 */
+function armButton(btn, confirmText, handler){
+  btn.addEventListener('click', ()=>{
+    if(!btn.classList.contains('arm')){
+      const old = btn.textContent;
+      btn.classList.add('arm');
+      btn.textContent = confirmText;
+      setTimeout(()=>{ btn.classList.remove('arm'); btn.textContent = old; }, 3000);
+      return;
+    }
+    btn.classList.remove('arm');
+    handler();
+  });
+}
+armButton($('#btnResetContent'), '⚠️ 再点一次确认恢复', ()=>{
+  lsSet('muyu_text_overrides', {});
+  lsSet('muyu_special', { counts:{}, options:{}, placeholders:{} });
+  addActivity('🔄 已恢复默认页面内容');
+  location.reload();
+});
+armButton($('#btnWipeAll'), '⚠️ 再点一次确认清空（不可恢复）', ()=>{
+  ['muyu_users','muyu_session','muyu_boss_key','muyu_todos','muyu_text_overrides','muyu_special','muyu_photos','muyu_config','muyu_activity','muyu_content_version'].forEach(k=>localStorage.removeItem(k));
+  location.reload();
+});
+
+/* ==================== 页面编辑系统 ==================== */
+const editables = new Map();
+const originals = {};
+const EXCLUDE_SEL = '#loginScreen,#bossBar,#workbench,#actPanel,#actDrawer,#actFab,#editModal,#toast,#footerLogout,.g-upload,.g-remove';
+function isExcluded(el){
+  return !!(el.closest(EXCLUDE_SEL) || el.closest('svg,canvas,script,style,template'));
+}
+function readElText(el){
+  return el.children.length ? el.innerText.replace(/\u00a0/g,' ') : el.textContent;
+}
+function collectEditables(){
+  editables.clear();
+  const seen = new Set();
+  $$('[data-eid]').forEach(el=>{
+    if(isExcluded(el)) return;
+    editables.set(el.dataset.eid, el);
+    seen.add(el);
+  });
+  let n = 0;
+  $$('body *').forEach(el=>{
+    if(seen.has(el) || el.children.length) return;
+    const tag = el.tagName;
+    if(['SCRIPT','STYLE','BR','INPUT','TEXTAREA','SELECT','OPTION','IMG','SVG','CANVAS','HR'].includes(tag)) return;
+    if(el.hasAttribute('data-eid') || el.hasAttribute('data-ph') || el.hasAttribute('data-count')) return;
+    const text = el.textContent;
+    if(!text || !text.trim()) return;
+    if(isExcluded(el)) return;
+    const eid = 'a' + (n++);
+    el.setAttribute('data-eid', eid);
+    editables.set(eid, el);
+  });
+  editables.forEach((el, eid)=>{ originals[eid] = readElText(el).replace(/\r/g,''); });
+}
+function applyOverrides(){
+  const ov = getOverrides();
+  editables.forEach((el, eid)=>{
+    if(ov[eid] === undefined) return;
+    if(el.children.length) el.innerText = ov[eid];
+    else el.textContent = ov[eid];
+  });
+}
+/* 特殊元素（数字/下拉选项/输入提示）的稳定键与持久化 */
+const specialKeys = new Map();
+function collectSpecial(){
+  specialKeys.clear();
+  let ci = 0, si = 0, pi = 0;
+  $$('body *').forEach(el=>{
+    if(isExcluded(el)) return;
+    if(el.hasAttribute('data-count')){
+      const k = 'c' + (ci++);
+      el.setAttribute('data-skey', k);
+      specialKeys.set(k, el);
+    } else if(el.tagName === 'SELECT'){
+      const k = 's' + (si++);
+      el.setAttribute('data-skey', k);
+      specialKeys.set(k, el);
+    } else if((el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') && el.getAttribute('placeholder') !== null){
+      const k = 'p' + (pi++);
+      el.setAttribute('data-skey', k);
+      specialKeys.set(k, el);
+    }
+  });
+}
+function getSpecial(){ return lsGet('muyu_special', { counts:{}, options:{}, placeholders:{} }); }
+function applySpecial(){
+  const sp = getSpecial();
+  specialKeys.forEach((el, k)=>{
+    const kind = k[0];
+    if(kind === 'c' && sp.counts[k] !== undefined){
+      el.dataset.count = sp.counts[k];
+      el.textContent = sp.counts[k];
+    } else if(kind === 's' && Array.isArray(sp.options[k])){
+      el.innerHTML = sp.options[k].map(l=>'<option>'+esc(l)+'</option>').join('');
+    } else if(kind === 'p' && sp.placeholders[k] !== undefined){
+      el.setAttribute('placeholder', sp.placeholders[k]);
+    }
+  });
+}
+function normText(s){
+  return String(s).replace(/\r/g,'').replace(/\s+$/,'');
+}
+function saveEditable(el){
+  const eid = el.dataset.eid;
+  if(!eid) return;
+  const original = normText(originals[eid] || '');
+  let text = readElText(el);
+  if(!original.includes('\n')) text = text.replace(/\s*\n+\s*/g, ' ');
+  text = normText(text);
+  const ov = getOverrides();
+  const prev = ov[eid] !== undefined ? normText(ov[eid]) : original;
+  if(text === prev) return;
+  if(text === original){
+    delete ov[eid];
+    lsSet('muyu_text_overrides', ov);
+    addActivity('↩️ 恢复默认：「'+trunc(original,14)+'」');
+    return;
+  }
+  ov[eid] = text;
+  lsSet('muyu_text_overrides', ov);
+  if(el.children.length) el.innerText = text;
+  else el.textContent = text;
+  addActivity('✏️ 修改文案：'+trunc(prev,12)+' → '+trunc(text,12));
+}
+function setEditMode(on, silent){
+  if(!on){
+    const a = document.activeElement;
+    if(a && a.getAttribute && a.getAttribute('data-eid')) a.blur();
+    document.body.classList.remove('edit-mode');
+    editables.forEach(el=>el.removeAttribute('contenteditable'));
+  } else {
+    document.body.classList.add('edit-mode');
+    editables.forEach(el=>{
+      el.setAttribute('contenteditable','true');
+      el.setAttribute('spellcheck','false');
+    });
+  }
+  const btn = $('#bbEdit');
+  if(btn){
+    btn.classList.toggle('bb-on', on);
+    btn.textContent = on ? '✅ 编辑中…点此结束' : '✏️ 编辑模式';
+  }
+  const btn2 = $('#btnToggleEdit2');
+  if(btn2) btn2.textContent = on ? '✅ 编辑模式已开启，点此关闭' : '开启编辑模式';
+  if(on && !silent) toast('✏️ 编辑模式已开启：点击页面任意文字直接修改');
+}
+$('#bbEdit').addEventListener('click', ()=> setEditMode(!document.body.classList.contains('edit-mode')));
+$('#btnToggleEdit2').addEventListener('click', ()=>{
+  $('#workbench').classList.remove('open');
+  document.body.style.overflow = '';
+  setEditMode(true);
+});
+document.addEventListener('focusout', e=>{
+  if(!document.body.classList.contains('edit-mode')) return;
+  const el = e.target;
+  if(el && el.getAttribute && el.getAttribute('data-eid')) saveEditable(el);
+});
+document.addEventListener('keydown', e=>{
+  if(e.key === 'Enter' && document.body.classList.contains('edit-mode') && e.target.getAttribute && e.target.getAttribute('data-eid')){
+    e.preventDefault();
+    e.target.blur();
+  }
+  if(e.key === 'Escape' && document.body.classList.contains('edit-mode')){
+    setEditMode(false);
+  }
+});
+document.addEventListener('click', e=>{
+  if(!document.body.classList.contains('edit-mode')) return;
+  const special = e.target.closest('[data-ph],[data-count],input,textarea,select');
+  if(special){ e.preventDefault(); e.stopPropagation(); openSpecialEdit(special); return; }
+  const ed = e.target.closest('[data-eid]');
+  if(ed){ e.preventDefault(); e.stopPropagation(); ed.focus(); }
+}, true);
+
+/* ==================== 特殊元素编辑弹窗 ==================== */
+const PH_CFG = { tel:'phone', phone:'phone', wechat:'wechatId', address:'address', hours:'hours' };
+const PH_NAMES = { tel:'联系电话', phone:'联系电话', wechat:'微信号', address:'工作室地址', hours:'营业时间' };
+let editTarget = null;
+let editKind = '';
+let editSkey = '';
+function openSpecialEdit(el){
+  editTarget = el;
+  editSkey = el.getAttribute('data-skey') || '';
+  const ta = $('#editModalText');
+  if(el.hasAttribute('data-count')){
+    editKind = 'count';
+    $('#editModalTitle').textContent = '🔢 修改数字';
+    $('#editModalSub').textContent = '当前数字 '+ (el.dataset.count||'0') +'（'+ labelFor(el) +'）';
+    ta.value = el.dataset.count || '0';
+    ta.rows = 2;
+  } else if(el.hasAttribute('data-ph')){
+    editKind = 'ph';
+    const k = el.getAttribute('data-ph');
+    $('#editModalTitle').textContent = '⚙️ 修改'+ (PH_NAMES[k]||'联系方式');
+    $('#editModalSub').textContent = '保存后页面所有位置同步更新';
+    ta.value = CONFIG[PH_CFG[k]] || '';
+    ta.rows = 2;
+  } else if(el.tagName === 'SELECT'){
+    editKind = 'options';
+    $('#editModalTitle').textContent = '🗂 修改下拉选项';
+    $('#editModalSub').textContent = '每行一个选项，保存后立即生效';
+    ta.value = [...el.options].map(o=>o.textContent).join('\n');
+    ta.rows = 7;
+  } else {
+    editKind = 'placeholder';
+    $('#editModalTitle').textContent = '💬 修改提示文字';
+    $('#editModalSub').textContent = '修改输入框的灰色占位提示';
+    ta.value = el.getAttribute('placeholder') || '';
+    ta.rows = 2;
+  }
+  $('#editModal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeEditModal(){
+  $('#editModal').classList.remove('open');
+  document.body.style.overflow = '';
+  editTarget = null;
+}
+function labelFor(el){
+  const sec = el.closest('section[id]');
+  return sec ? sec.id : el.tagName.toLowerCase();
+}
+$('#editModalCancel').addEventListener('click', closeEditModal);
+$('#editModalSave').addEventListener('click', ()=>{
+  const v = $('#editModalText').value;
+  const el = editTarget;
+  if(!el){ closeEditModal(); return; }
+  if(editKind === 'count'){
+    const num = parseInt(v, 10);
+    if(isNaN(num) || num < 0){ toast('请输入有效数字'); return; }
+    el.dataset.count = num;
+    el.textContent = num;
+    if(editSkey){
+      const sp = getSpecial();
+      sp.counts[editSkey] = num;
+      lsSet('muyu_special', sp);
+    }
+    addActivity('🔢 修改数字「'+labelFor(el)+'」→ '+num);
+  } else if(editKind === 'ph'){
+    const k = el.getAttribute('data-ph');
+    const cfgKey = PH_CFG[k];
+    if(!cfgKey){ closeEditModal(); return; }
+    const old = CONFIG[cfgKey] || '';
+    CONFIG[cfgKey] = v;
+    saveConfig();
+    fillConfig();
+    renderAllQr();
+    addActivity('⚙️ 修改'+ (PH_NAMES[k]||k) +'：'+trunc(old,12)+' → '+trunc(v,12));
+  } else if(editKind === 'options'){
+    const lines = v.split('\n').map(s=>s.trim()).filter(Boolean);
+    if(!lines.length){ toast('至少保留一个选项'); return; }
+    const old = [...el.options].map(o=>o.textContent).join('、');
+    el.innerHTML = lines.map(l=>'<option>'+esc(l)+'</option>').join('');
+    if(editSkey){
+      const sp = getSpecial();
+      sp.options[editSkey] = lines;
+      lsSet('muyu_special', sp);
+    }
+    addActivity('🗂 修改下拉选项：'+trunc(old,12)+' → '+trunc(lines.join('、'),12));
+  } else {
+    const old = el.getAttribute('placeholder') || '';
+    el.setAttribute('placeholder', v);
+    if(editSkey){
+      const sp = getSpecial();
+      sp.placeholders[editSkey] = v;
+      lsSet('muyu_special', sp);
+    }
+    addActivity('💬 修改提示文字：'+trunc(old,12)+' → '+trunc(v,12));
+  }
+  closeEditModal();
+});
+
+/* ==================== 风采区照片上传 ==================== */
+function getPhotos(){ return lsGet('muyu_photos', {}); }
+function applyPhotos(){
+  const photos = getPhotos();
+  $$('#galleryGrid .g-item[data-gid]').forEach(item=>{
+    const gid = item.dataset.gid;
+    const url = photos[gid];
+    const img = item.querySelector('.g-img');
+    if(url){ img.src = url; item.classList.add('has-photo'); }
+    else { img.removeAttribute('src'); item.classList.remove('has-photo'); }
+  });
+}
+function compressImage(file, cb){
+  const reader = new FileReader();
+  reader.onload = ()=>{
+    const img = new Image();
+    img.onload = ()=>{
+      const maxW = 1280;
+      const scale = Math.min(1, maxW / img.width);
+      const w = Math.round(img.width * scale);
+      const h = Math.round(img.height * scale);
+      const c = document.createElement('canvas');
+      c.width = w; c.height = h;
+      c.getContext('2d').drawImage(img, 0, 0, w, h);
+      cb(c.toDataURL('image/jpeg', .82));
+    };
+    img.onerror = ()=>{ toast('图片读取失败，请换一张试试'); };
+    img.src = reader.result;
+  };
+  reader.readAsDataURL(file);
+}
+function galleryCap(gid){
+  const el = $('#galleryGrid .g-item[data-gid="'+gid+'"] .g-cap');
+  return el ? el.textContent : gid;
+}
+function setPhoto(gid, dataUrl){
+  const photos = getPhotos();
+  photos[gid] = dataUrl;
+  try{
+    lsSet('muyu_photos', photos);
+  }catch(e){
+    toast('⚠️ 图片太大，浏览器空间不足（建议单张 2MB 以内）');
+    return;
+  }
+  applyPhotos();
+  addActivity('📷 上传照片到「'+trunc(galleryCap(gid),10)+'」');
+  toast('✅ 照片已上传并保存');
+}
+function removePhoto(gid){
+  const photos = getPhotos();
+  if(!photos[gid]) return;
+  delete photos[gid];
+  lsSet('muyu_photos', photos);
+  applyPhotos();
+  addActivity('🗑 移除了「'+trunc(galleryCap(gid),10)+'」的照片');
+  toast('照片已移除');
+}
+function pickFile(gid){
+  const inp = document.createElement('input');
+  inp.type = 'file';
+  inp.accept = 'image/*';
+  inp.onchange = ()=>{
+    const f = inp.files && inp.files[0];
+    if(!f) return;
+    if(f.size > 8*1024*1024){ toast('图片不能超过 8MB'); return; }
+    compressImage(f, dataUrl=> setPhoto(gid, dataUrl));
+  };
+  inp.click();
+}
+document.addEventListener('click', e=>{
+  if(!document.body.classList.contains('is-boss')) return;
+  const up = e.target.closest('.g-upload');
+  if(up){ e.stopPropagation(); pickFile(up.closest('.g-item').dataset.gid); return; }
+  const rm = e.target.closest('.g-remove');
+  if(rm){
+    e.stopPropagation();
+    const gid = rm.closest('.g-item').dataset.gid;
+    if(!rm.classList.contains('arm')){
+      rm.classList.add('arm');
+      setTimeout(()=>rm.classList.remove('arm'), 3000);
+      return;
+    }
+    removePhoto(gid);
+  }
+});
+$$('#galleryGrid .g-item[data-gid]').forEach(item=>{
+  item.addEventListener('dragover', e=>{
+    if(!document.body.classList.contains('is-boss')) return;
+    e.preventDefault();
+    item.classList.add('dragover');
+  });
+  item.addEventListener('dragleave', ()=> item.classList.remove('dragover'));
+  item.addEventListener('drop', e=>{
+    if(!document.body.classList.contains('is-boss')) return;
+    e.preventDefault();
+    item.classList.remove('dragover');
+    const f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+    if(!f || !f.type.startsWith('image/')){ toast('请拖入图片文件'); return; }
+    if(f.size > 8*1024*1024){ toast('图片不能超过 8MB'); return; }
+    compressImage(f, dataUrl=> setPhoto(item.dataset.gid, dataUrl));
+  });
+});
+
+/* ==================== 修改记录（实时） ==================== */
+function actItemHtml(a){
+  return '<div class="act-item"><span class="t">'+esc(a.time)+'</span><span class="x">'+esc(a.text)+'</span></div>';
+}
+function renderActivity(){
+  const list = getActivity();
+  const html = list.length ? list.map(actItemHtml).join('') : '<div class="act-empty">暂无修改记录</div>';
+  $('#actList').innerHTML = html;
+  $('#actDrawerList').innerHTML = html;
+  const fb = $('#actFabBadge');
+  fb.textContent = list.length > 99 ? '99+' : list.length;
+  fb.style.display = list.length ? '' : 'none';
+}
+function addActivity(text){
+  const list = getActivity();
+  list.unshift({ id: uid(), time: nowStr(), text });
+  lsSet('muyu_activity', list.slice(0, 300));
+  renderActivity();
+}
+$('#actToggle').addEventListener('click', ()=> $('#actPanel').classList.toggle('open'));
+$('#actClear').addEventListener('click', ()=>{
+  lsSet('muyu_activity', []);
+  renderActivity();
+  toast('修改记录已清空');
+});
+$('#bbLog').addEventListener('click', ()=>{
+  if(window.innerWidth <= 900) $('#actDrawer').classList.add('open');
+  else $('#actPanel').classList.toggle('open');
+});
+$('#actFab').addEventListener('click', ()=>{
+  $('#actDrawer').classList.add('open');
+  document.body.style.overflow = 'hidden';
+});
+$('#adClose').addEventListener('click', ()=>{
+  $('#actDrawer').classList.remove('open');
+  document.body.style.overflow = '';
+});
+
+/* ==================== 启动 ==================== */
+collectEditables();
+collectSpecial();
+applyOverrides();
+applySpecial();
+applyPhotos();
+renderAllQr();
+renderActivity();
+loadCfgForm();
+const initSession = getSession();
+if(initSession){
+  loginScreen.classList.add('hidden');
+  document.body.classList.remove('locked');
+  applyRole();
+} else {
+  document.body.classList.add('locked');
+  $('#footerLogout').style.display = 'none';
+}
+</script>
+</body>
+</html>
